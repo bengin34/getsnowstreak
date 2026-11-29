@@ -123,7 +123,7 @@ if (typeof document !== 'undefined') {
       const days = y ? daysUntil(new Date(y, m - 1, d), today) : NaN;
       const msg = document.getElementById('count-msg');
       document.getElementById('count-days').textContent = Number.isFinite(days) && days >= 0 ? days : '–';
-      unit.textContent = (days === 1 && t.unit_one) || units; // set only where 1 needs its own form (pl)
+      unit.textContent = (days === 1 && t.unit_one) || (days >= 2 && days <= 4 && t.unit_few) || units; // unit_few: cs 2–4
       if (!Number.isFinite(days)) msg.textContent = '';
       else if (days < 0) msg.innerHTML = t.past;
       else if (days >= PROGRAM_WEEKS * 7) {
