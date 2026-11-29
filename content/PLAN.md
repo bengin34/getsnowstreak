@@ -57,3 +57,26 @@ Writer rules: `content/README.md`. Every guide links to the hub and at least 2 o
 |---|---|---|---|---|---|
 | round-3: best-time-to-ski, early-season, spring, europe, beginners | written 2026-11-20 | written 2026-11-22 | written 2026-11-22 | written 2026-11-22 | written 2026-11-22 |
 | round-3: best-family, cheap-europe, ski-in-ski-out | written 2026-11-20 | written 2026-11-26 | written 2026-11-26 | written 2026-11-26 | written 2026-11-26 |
+
+## Round 4 — on-snow basics (MEN-1494, 2026-11-29)
+
+Round-1 to round-3 backlog was empty. Topics picked for informational search intent with no existing guide on it (no measured volume).
+
+| id | Intent | Seed keywords (en) | App tie-in | Links to |
+|---|---|---|---|---|
+| `skiing-calories-burned` | how much energy a ski day uses | how many calories does skiing burn | ski day log | cardio, legs, plan |
+| `ski-slope-colours` | what piste colours mean by country | ski slope colours, ski run difficulty | ski day log | beginner trip, beginner resorts, plan |
+| `fis-ski-rules` | the FIS rules of conduct explained | FIS rules, ski slope etiquette | ski day log | beginner trip, fatigue, plan |
+| `ski-trip-packing-list` | what to pack | ski trip packing list, what to take skiing | countdown | beginner trip, budget, plan |
+| `ski-boot-shin-pain` | why shins hurt in ski boots | shin pain ski boots, shin bang | strength + balance sessions | ankle mobility, first day back, plan |
+| `ski-lower-back-pain` | back ache from skiing | lower back pain skiing | core session | core, hips, plan |
+| `ski-altitude-sickness` | altitude symptoms on ski trips | altitude sickness skiing | countdown | recovery, packing, plan |
+| `how-long-to-learn-to-ski` | learning timeline | how long does it take to learn to ski | ski day log | beginner trip, slope colours, plan |
+| `skiing-vs-snowboarding` | which to learn | skiing vs snowboarding which is easier | picker, sessions | snowboard workout, learn, plan |
+| `what-to-wear-skiing` | layering | what to wear skiing | countdown | packing, warm-up, plan |
+| `ski-glute-exercises` | glute strength for skiers | glute exercises for skiing | Session A | squats, lunges, plan |
+| `ski-training-for-kids` | getting children ski-fit | ski exercises for kids | home routine | family resorts, warm-up, plan |
+
+| id | en | de | fr | it | es |
+|---|---|---|---|---|---|
+| round-4: calories, slope-colours, fis-rules, packing-list, boot-shin-pain | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 |
