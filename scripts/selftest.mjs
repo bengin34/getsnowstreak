@@ -1,5 +1,6 @@
 // node scripts/selftest.mjs
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { daysUntil, defaultFirstDay, passMath, slalomPath, stuntFrames } from '../assets/js/site.js';
 
 assert.equal(daysUntil(new Date(2026, 11, 13), new Date(2026, 10, 2)), 41);
@@ -19,5 +20,51 @@ assert.equal(slalomPath(2), 'M50,0 C82,125 82,375 50,500 C18,625 18,875 50,1000'
   assert.equal(r.frames.at(-1).offset, 1);
   assert.match(r.frames[6].transform, /translate\(200\.0px, -80\.0px\) rotate\(-180\.0deg\)/); // apex: 4*50*.25 + 30 above
   assert.deepEqual(r.landings, [{ t: 400, x: 300, y: 0 }]);
+}
+// MEN-1497: countdown + calculator on the built home pages, through a minimal DOM stub
+{
+  const open = async (lang) => {
+    const page = readFileSync(new URL(`../${lang}/index.html`, import.meta.url), 'utf8');
+    const el = (o = {}) => ({ textContent: '', innerHTML: '', value: '', style: {}, classList: { toggle() {} },
+      addEventListener(type, fn) { this[type] = fn; }, ...o });
+    const els = {
+      i18n: el({ textContent: page.match(/id="i18n">(.*?)<\/script>/s)[1] }),
+      'c-pass': el({ value: page.match(/id="c-pass" value="(\d+)"/)[1] }),
+      'c-ticket': el({ value: page.match(/id="c-ticket" value="(\d+)"/)[1] }),
+      'c-days': el({ value: '5' }),
+    };
+    for (const id of ['first-day', 'count-days', 'count-msg', 'calc', 'c-even', 'c-line', 'c-bar', 'c-mark']) els[id] = el();
+    const unit = el({ textContent: page.match(/id="count-days">[^<]*<\/b> <span>([^<]*)</)[1] });
+    const doc = { getElementById: (id) => els[id], querySelector: (s) => (s === '.count-num span' ? unit : null) };
+    globalThis.document = doc;
+    await import(`../assets/js/site.js?${lang}`);
+    return {
+      line: els['c-line'],
+      in(days) {
+        globalThis.document = doc; // render() reads the global; each page needs its own
+        const d = new Date();
+        d.setDate(d.getDate() + days);
+        els['first-day'].value = [d.getFullYear(), d.getMonth() + 1, d.getDate()].map((n) => String(n).padStart(2, '0')).join('-');
+        els['count-msg'].innerHTML = '';
+        els['first-day'].input();
+        return { unit: unit.textContent, msg: els['count-msg'].innerHTML };
+      },
+    };
+  };
+  const cs = await open('cs'), nb = await open('nb'), fi = await open('fi');
+  for (const [days, word] of [[0, 'dní'], [1, 'den'], [2, 'dny'], [3, 'dny'], [4, 'dny'], [5, 'dní'], [38, 'dní'], [1, 'den'], [20, 'dní']]) {
+    assert.equal(cs.in(days).unit, `${word} do první jízdy`, `cs ${days}`);
+  }
+  assert.equal(nb.in(1).unit, 'dag til første tur');
+  assert.equal(nb.in(3).unit, 'dager til første tur');
+  assert.equal(fi.in(1).unit, 'päivä ensimmäiseen laskuun');
+  assert.equal(fi.in(3).unit, 'päivää ensimmäiseen laskuun');
+  assert.ok(cs.in(20).msg.includes('<b>2 z 6 týdnů</b>'));
+  assert.ok(nb.in(20).msg.includes('<b>2 av 6 uker</b>'));
+  assert.ok(fi.in(20).msg.includes('<b>2 kuudesta viikosta</b>'));
+  assert.match(cs.line.innerHTML, /Kč/);
+  assert.match(nb.line.innerHTML, /\d\s?kr/);
+  assert.match(fi.line.innerHTML, /€/);
+  delete globalThis.document;
 }
 console.log('selftest ok');

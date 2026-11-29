@@ -21,7 +21,8 @@ SITE = json.loads((ROOT / "site.json").read_text())
 URL = SITE["url"].rstrip("/")
 LANGS = SITE["langs"]
 NAMES = {"en": "English", "de": "Deutsch", "fr": "Français", "it": "Italiano", "es": "Español",
-         "nl": "Nederlands", "pl": "Polski", "sv": "Svenska"}
+         "nl": "Nederlands", "pl": "Polski", "sv": "Svenska",
+         "cs": "Čeština", "nb": "Norsk", "fi": "Suomi"}
 RAW = {"hero_h1"}  # keys whose value is trusted inline HTML
 
 RIDGE_FAR = "M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"

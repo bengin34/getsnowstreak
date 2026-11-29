@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>SnowStreak: laskettelutreeni ja laskupäivien loki</title>
+<meta name="description" content="Hiihtokunto kuntoon kuudessa viikossa lyhyillä kehonpainotreeneillä. Sen jälkeen kirjaat laskupäivät ja näet, mitä kausikortti maksaa päivää kohden." />
+<link rel="canonical" href="https://getsnowstreak.app/fi/" />
+<link rel="alternate" hreflang="en" href="https://getsnowstreak.app/" />
+<link rel="alternate" hreflang="de" href="https://getsnowstreak.app/de/" />
+<link rel="alternate" hreflang="fr" href="https://getsnowstreak.app/fr/" />
+<link rel="alternate" hreflang="it" href="https://getsnowstreak.app/it/" />
+<link rel="alternate" hreflang="es" href="https://getsnowstreak.app/es/" />
+<link rel="alternate" hreflang="nl" href="https://getsnowstreak.app/nl/" />
+<link rel="alternate" hreflang="pl" href="https://getsnowstreak.app/pl/" />
+<link rel="alternate" hreflang="sv" href="https://getsnowstreak.app/sv/" />
+<link rel="alternate" hreflang="cs" href="https://getsnowstreak.app/cs/" />
+<link rel="alternate" hreflang="nb" href="https://getsnowstreak.app/nb/" />
+<link rel="alternate" hreflang="fi" href="https://getsnowstreak.app/fi/" />
+<link rel="alternate" hreflang="x-default" href="https://getsnowstreak.app/" />
+<meta name="theme-color" content="#070c17" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SnowStreak" />
+<meta property="og:locale" content="fi_FI" />
+<meta property="og:title" content="SnowStreak: laskettelutreeni ja laskupäivien loki" />
+<meta property="og:description" content="Hiihtokunto kuntoon kuudessa viikossa lyhyillä kehonpainotreeneillä. Sen jälkeen kirjaat laskupäivät ja näet, mitä kausikortti maksaa päivää kohden." />
+<meta property="og:url" content="https://getsnowstreak.app/fi/" />
+<meta property="og:image" content="https://getsnowstreak.app/assets/img/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="apple-itunes-app" content="app-id=6821138329" />
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+<link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/img/screens/fi/streak-780.webp" as="image" fetchpriority="high" />
+<link rel="stylesheet" href="/assets/css/site.css" />
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SnowStreak", "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "url": "https://getsnowstreak.app/fi/", "description": "Hiihtokunto kuntoon kuudessa viikossa lyhyillä kehonpainotreeneillä. Sen jälkeen kirjaat laskupäivät ja näet, mitä kausikortti maksaa päivää kohden.", "image": "https://getsnowstreak.app/assets/img/icon-192.png", "installUrl": "https://apps.apple.com/app/id6821138329", "inLanguage": "fi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Mendi Tekstilwaren"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fi", "mainEntity": [{"@type": "Question", "name": "Tarvitsenko kuntosalia tai välineitä?", "acceptedAnswer": {"@type": "Answer", "text": "Et. Kaikki treenit tehdään oman kehon painolla. Tarvitset vähän lattiatilaa ja seinän seinäistuntaan."}}, {"@type": "Question", "name": "Sopiiko sovellus lumilautailijoille?", "acceptedAnswer": {"@type": "Answer", "text": "Sopii. Treenit kehittävät jalkojen voimaa, polvien hallintaa ja kestävyyttä, joita tarvitset laudalla yhtä paljon kuin suksilla, ja loki laskee lautapäivän kuten minkä tahansa muun."}}, {"@type": "Question", "name": "Seuraako SnowStreak laskujani GPS:llä?", "acceptedAnswer": {"@type": "Answer", "text": "Ei. Kirjaat jokaisen päivän itse yhdellä napautuksella. Taustasijaintia ei käytetä, ja sovellus toimii kokonaan ilman verkkoa."}}, {"@type": "Question", "name": "Ensimmäiseen laskettelupäivään on alle kuusi viikkoa. Onko liian myöhäistä?", "acceptedAnswer": {"@type": "Answer", "text": "Ei ole. Aloita tällä viikolla. Aloitusnäkymän lähtölaskenta näyttää, paljonko aikaa on, ja jokainen jalkatreeniviikko auttaa ensimmäisenä päivänä."}}, {"@type": "Question", "name": "Mitä Premium maksaa?", "acceptedAnswer": {"@type": "Answer", "text": "Tarjolla on vuositilaus, jossa on 7 päivän ilmainen kokeilu, sekä ikuinen kertaosto. Hinnat vaihtelevat maittain ja näkyvät sovelluksessa ennen ostoa. Voit perua vuositilauksen milloin vain App Storen asetuksissa."}}, {"@type": "Question", "name": "Onko Android-versiota?", "acceptedAnswer": {"@type": "Answer", "text": "SnowStreak on nyt saatavilla iPhonelle. Android-versio on tulossa Google Playhin."}}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Siirry sisältöön</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/fi/"><img src="/assets/img/icon-192.webp" width="32" height="32" alt="" /> SnowStreak</a>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#before">Ennen kautta</a>
+      <a href="#season">Kausiloki</a>
+      <a href="#pricing">Premium</a>
+      <a href="#faq">Kysymykset</a>
+    </nav>
+    <details class="langs">
+      <summary title="Kieli">FI</summary>
+      <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/fi/" hreflang="fi" lang="fi" aria-current="page">Suomi</a></li></ul>
+    </details>
+    <a class="top-cta" href="https://apps.apple.com/app/id6821138329" rel="noopener">Lataa iPhoneen</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero night">
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Laskettelukunto ja kausiloki</p>
+        <h1>Ole valmis <em>ensimmäiseen laskuun.</em></h1>
+        <p class="lede">Jokainen kausi alkaa samalla tavalla: kolme laskua, ja jalat ovat loppu. SnowStreak antaa sinulle kuusi viikkoa lyhyitä kehonpainotreenejä ennen ensimmäistä laskettelupäivää ja kirjaa sen jälkeen jokaisen päivän rinteessä.</p>
+        <div class="stores"><a class="store" href="https://apps.apple.com/app/id6821138329" rel="noopener"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span>Lataa App Storesta</span></a><span class="soon">Android: tulossa Google Playhin</span></div>
+        <p class="note">Aloitus on ilmainen. Ei tiliä. Toimii ilman verkkoa.</p>
+
+        <form class="count" id="count" onsubmit="return false">
+          <label for="first-day">Ensimmäinen laskettelupäiväsi</label>
+          <div class="count-row">
+            <input type="date" id="first-day" />
+            <output for="first-day" class="count-num"><b id="count-days">–</b> <span>päivää ensimmäiseen laskuun</span></output>
+          </div>
+          <p class="count-msg" id="count-msg" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="hero-phone">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="phone">
+          <img src="/assets/img/screens/fi/streak-780.webp" srcset="/assets/img/screens/fi/streak-390.webp 390w, /assets/img/screens/fi/streak-780.webp 780w" sizes="(max-width: 900px) 70vw, 340px" width="390" height="848" fetchpriority="high" alt="SnowStreakin aloitusnäkymä: 38 päivää ensimmäiseen laskuun, 14 / 18 treeniä tehty, 4 viikon putki ja seuraava treeni Teho ja kestävyys, 22 minuuttia." />
+        </div>
+      </div>
+    </div>
+    <svg class="ridges night-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
+  </section>
+
+  <section class="before night-deep" id="before">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">Ennen kautta</p>
+        <h2>Kuusi viikkoa. Kolme treeniä viikossa. Ilman kuntosalia.</h2>
+        <p class="lede">Kolme vuorottelevaa treeniä rakentavat jalkojen voimaa, polvien hallintaa ja kestävyyttä, jotta jaksat rinteessä koko iltapäivän.</p>
+        <ol class="points">
+          <li><b>17–22 minuuttia</b><span>Ehtii tehdä ennen töitä. Treenit pitenevät hieman viikkojen edetessä.</span></li>
+          <li><b>Ohjattu treeni</b><span>Työ- ja lepoajastimet, liikkeen mallivideo ja yksi vinkki per liike. Kyykkyhypyt, luisteluhypyt, seinäistunta.</span></li>
+          <li><b>Aloittelija tai kokenut</b><span>Jokaisesta treenistä on molemmat versiot. Voit vaihtaa milloin vain.</span></li>
+          <li><b>Putki lasketaan viikoissa</b><span>Kolme treeniä viikossa pitää putken elossa, joten lepopäivä ei katkaise sitä.</span></li>
+        </ol>
+      </div>
+      <div class="duo">
+        <div class="phone"><img src="/assets/img/screens/fi/program-390.webp" srcset="/assets/img/screens/fi/program-390.webp 390w, /assets/img/screens/fi/program-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="6 viikon ohjelman näkymä: viikot 5 ja 6, treeni A Jalkojen voima, treeni B Tasapaino ja polvet ja treeni C Teho ja kestävyys, 22 minuuttia." /></div>
+        <div class="phone"><img src="/assets/img/screens/fi/session-390.webp" srcset="/assets/img/screens/fi/session-390.webp 390w, /assets/img/screens/fi/session-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Treeninäkymä: Kyykkyhyppy ja liikkeen malli, ajastimessa 50 sekuntia, kierros 1 / 4, seuraavaksi Luisteluhypyt." /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flip" aria-labelledby="flip-h">
+    <div class="wrap flip-copy">
+      <p class="kicker">Kauden alku</p>
+      <h2 id="flip-h">Ensimmäisenä päivänä sovellus vaihtaa puolta.</h2>
+      <p class="lede">Treenin tilalle tulee kausiloki. Sama sovellus, ei asetuksia.</p>
+    </div>
+    <div class="sun" aria-hidden="true"></div>
+    <svg class="ridges day-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
+  </section>
+
+  <section class="season day" id="season">
+    <div class="wrap split rev">
+      <div class="duo">
+        <div class="phone"><img src="/assets/img/screens/fi/plan-390.webp" srcset="/assets/img/screens/fi/plan-390.webp 390w, /assets/img/screens/fi/plan-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Kausinäkymä: 14 laskettelupäivää, 18 € per päivä, kausikortti maksoi itsensä, säästöä 255 € päivälippuihin verrattuna." /></div>
+        <div class="phone"><img src="/assets/img/screens/fi/log-390.webp" srcset="/assets/img/screens/fi/log-390.webp 390w, /assets/img/screens/fi/log-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Viimeisimmät laskettelupäivät: Val d&#x27;Isère, Méribel, Les Arcs, Tignes ja La Plagne, mukana päivämäärä, olosuhdekuvake ja tähtiarvio." /></div>
+      </div>
+      <div>
+        <p class="kicker">Kauden aikana</p>
+        <h2>Kirjaa laskettelupäivä yhdellä napautuksella. Näe, kannattiko kausikortti.</h2>
+        <p class="lede">Päivämäärä, hiihtokeskus, olosuhteet, arvio ja halutessasi muistiinpano. SnowStreak laskee luvut jokaisen kirjauksen jälkeen.</p>
+        <ol class="points">
+          <li><b>Hinta per laskettelupäivä</b><span>Kortin hinta jaettuna toteutuneilla laskupäivillä, päivittyy jokaisesta kirjauksesta.</span></li>
+          <li><b>Takaisinmaksupäivä</b><span>Päivä, jona kausikortti voittaa päiväliput, ja paljonko säästät sen jälkeen.</span></li>
+          <li><b>Kauden koostekortti</b><span>Päivät, keskukset, paras päivä ja päivähinta yhdellä kortilla, jonka voit jakaa.</span></li>
+          <li><b>CSV-vienti</b><span>Kaikki laskettelupäiväsi talteen vaikka taulukkoon.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <form class="calc" id="calc" onsubmit="return false">
+        <h3>Kannattaako kausikortti?</h3>
+        <div class="calc-in">
+          <label>Kausikortti <input type="number" inputmode="decimal" min="0" step="1" id="c-pass" value="690" /></label>
+          <label>Päivälippu <input type="number" inputmode="decimal" min="0" step="1" id="c-ticket" value="62" /></label>
+          <label>Montako päivää laskettelet <input type="number" inputmode="numeric" min="1" max="200" step="1" id="c-days" value="10" /></label>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <p class="calc-big" id="c-even"></p>
+          <p id="c-line"></p>
+          <div class="track" aria-hidden="true"><i id="c-bar"></i><s id="c-mark"></s></div>
+        </div>
+        <p class="calc-note">Tässä karkea arvio. Sovellus laskee toteutuneista päivistäsi.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="privacy day-alt">
+    <div class="wrap">
+      <p class="kicker">Yksityisyys edellä</p>
+      <h2>Ei GPS-seurantaa.</h2>
+      <ul class="trio">
+        <li><b>Ei tiliä</b><span>Ei rekisteröitymistä. Avaa ja aloita.</span></li>
+        <li><b>Puhelimessasi</b><span>Treenit, kausikortti ja laskettelupäivät pysyvät laitteessasi. Ei taustasijaintia, ei analytiikkaprofiilia.</span></li>
+        <li><b>Toimii ilman verkkoa</b><span>Myös tunturissa, jossa kenttä usein pätkii.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pricing day" id="pricing">
+    <div class="wrap">
+      <p class="kicker">Premium</p>
+      <h2>Aloita ilmaiseksi. Avaa koko kausi.</h2>
+      <div class="plans">
+        <div class="plan"><h3>Ilmainen</h3><ul><li>Ohjelman viikko 1</li><li>Viikkoputki ja lähtölaskenta</li><li>5 ensimmäistä laskettelupäivääsi</li></ul></div>
+        <div class="plan pro"><h3>Premium</h3><ul><li>Viikot 2–6</li><li>Rajattomasti laskettelupäiviä</li><li>Päivähinta ja takaisinmaksu</li><li>Kauden koostekortti</li><li>CSV-vienti</li></ul><p>Vuositilaus, jossa 7 päivän ilmainen kokeilu, tai kertaosto, joka on voimassa ikuisesti. Maasi hinta näkyy sovelluksessa ennen ostoa.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq day-alt" id="faq">
+    <div class="wrap narrow">
+      <h2>Kysymykset</h2>
+      <details><summary>Tarvitsenko kuntosalia tai välineitä?</summary><p>Et. Kaikki treenit tehdään oman kehon painolla. Tarvitset vähän lattiatilaa ja seinän seinäistuntaan.</p></details><details><summary>Sopiiko sovellus lumilautailijoille?</summary><p>Sopii. Treenit kehittävät jalkojen voimaa, polvien hallintaa ja kestävyyttä, joita tarvitset laudalla yhtä paljon kuin suksilla, ja loki laskee lautapäivän kuten minkä tahansa muun.</p></details><details><summary>Seuraako SnowStreak laskujani GPS:llä?</summary><p>Ei. Kirjaat jokaisen päivän itse yhdellä napautuksella. Taustasijaintia ei käytetä, ja sovellus toimii kokonaan ilman verkkoa.</p></details><details><summary>Ensimmäiseen laskettelupäivään on alle kuusi viikkoa. Onko liian myöhäistä?</summary><p>Ei ole. Aloita tällä viikolla. Aloitusnäkymän lähtölaskenta näyttää, paljonko aikaa on, ja jokainen jalkatreeniviikko auttaa ensimmäisenä päivänä.</p></details><details><summary>Mitä Premium maksaa?</summary><p>Tarjolla on vuositilaus, jossa on 7 päivän ilmainen kokeilu, sekä ikuinen kertaosto. Hinnat vaihtelevat maittain ja näkyvät sovelluksessa ennen ostoa. Voit perua vuositilauksen milloin vain App Storen asetuksissa.</p></details><details><summary>Onko Android-versiota?</summary><p>SnowStreak on nyt saatavilla iPhonelle. Android-versio on tulossa Google Playhin.</p></details>
+    </div>
+  </section>
+
+  
+
+  <section class="final night">
+    <svg class="ridges top-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
+    <div class="wrap final-in">
+      <h2>Kausi on lähempänä kuin luulet.</h2>
+      <p class="lede">Kuuden viikon päästä voit olla se, joka pyytää vielä yhtä laskua.</p>
+      <div class="stores"><a class="store" href="https://apps.apple.com/app/id6821138329" rel="noopener"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span>Lataa App Storesta</span></a><span class="soon">Android: tulossa Google Playhin</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="brand"><img src="/assets/img/icon-192.webp" width="28" height="28" alt="" loading="lazy" /> SnowStreak</p>
+      <p>Treeni ennen kautta ja laskupäivien loki.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Tietosuoja</a>
+      <a href="/support/">Tuki</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Käyttöehdot</a>
+    </nav>
+    <ul class="foot-langs" aria-label="Kieli"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/fi/" hreflang="fi" lang="fi" aria-current="page">Suomi</a></li></ul>
+  </div>
+  <p class="wrap fine">Harjoitteluväline, ei lääketieteellistä neuvontaa. Lopeta, jos johonkin sattuu, ja keskustele ensin lääkärin kanssa, jos olet palaamassa polvivamman jälkeen.</p>
+</footer>
+
+<div class="sticky-cta"><a href="https://apps.apple.com/app/id6821138329" rel="noopener">Lataa iPhoneen</a></div>
+
+<script type="application/json" id="i18n">{"ok": "Aloita kuuden viikon ohjelma viimeistään <b>{date}<\/b>, niin olet valmis.", "late": "Aikaa on alle kuusi viikkoa. Aloita tällä viikolla, niin ehdit tehdä ohjelmasta <b>{weeks} kuudesta viikosta<\/b> ennen ensimmäistä laskua.", "now": "Se on jo pian. Muutamakin treeni on parempi kuin tulla rinteeseen kylmiltään. Aloita tänään.", "past": "Tuo päivä on jo mennyt. Valitse ensi kauden ensimmäinen päivä.", "even": "Kausikortti maksaa itsensä takaisin <b>päivänä {n}<\/b>.", "saved": "Päiviä: {days}. <b>{cost}<\/b> per laskettelupäivä, säästöä päivälippuihin verrattuna {saved}.", "short": "Päiviä: {days}. <b>{cost}<\/b> per laskettelupäivä. Päiväliput olisivat tulleet {extra} halvemmiksi. Päiviä takaisinmaksuun: {more}.", "bad": "Syötä kausikortin ja päivälipun hinta.", "ride_h": "Sukset vai lauta?", "ride_p": "Valitse ja vieritä mäki alas.", "ride_ski": "Sukset", "ride_board": "Lumilauta", "ride_skip": "Ohita", "unit_one": "päivä ensimmäiseen laskuun", "lang": "fi", "currency": "EUR"}</script>
+<script type="module" src="/assets/js/site.js"></script>
+</body>
+</html>

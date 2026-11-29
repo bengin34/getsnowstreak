@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>SnowStreak: app for skitrening og logg over skidager</title>
+<meta name="description" content="Seks uker med korte økter med egen kroppsvekt gir skitrening før sesongen. Etterpå logger du hver skidag og ser hva sesongkortet koster per dag." />
+<link rel="canonical" href="https://getsnowstreak.app/nb/" />
+<link rel="alternate" hreflang="en" href="https://getsnowstreak.app/" />
+<link rel="alternate" hreflang="de" href="https://getsnowstreak.app/de/" />
+<link rel="alternate" hreflang="fr" href="https://getsnowstreak.app/fr/" />
+<link rel="alternate" hreflang="it" href="https://getsnowstreak.app/it/" />
+<link rel="alternate" hreflang="es" href="https://getsnowstreak.app/es/" />
+<link rel="alternate" hreflang="nl" href="https://getsnowstreak.app/nl/" />
+<link rel="alternate" hreflang="pl" href="https://getsnowstreak.app/pl/" />
+<link rel="alternate" hreflang="sv" href="https://getsnowstreak.app/sv/" />
+<link rel="alternate" hreflang="cs" href="https://getsnowstreak.app/cs/" />
+<link rel="alternate" hreflang="nb" href="https://getsnowstreak.app/nb/" />
+<link rel="alternate" hreflang="fi" href="https://getsnowstreak.app/fi/" />
+<link rel="alternate" hreflang="x-default" href="https://getsnowstreak.app/" />
+<meta name="theme-color" content="#070c17" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SnowStreak" />
+<meta property="og:locale" content="nb_NO" />
+<meta property="og:title" content="SnowStreak: app for skitrening og logg over skidager" />
+<meta property="og:description" content="Seks uker med korte økter med egen kroppsvekt gir skitrening før sesongen. Etterpå logger du hver skidag og ser hva sesongkortet koster per dag." />
+<meta property="og:url" content="https://getsnowstreak.app/nb/" />
+<meta property="og:image" content="https://getsnowstreak.app/assets/img/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="apple-itunes-app" content="app-id=6821138329" />
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+<link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/img/screens/nb/streak-780.webp" as="image" fetchpriority="high" />
+<link rel="stylesheet" href="/assets/css/site.css" />
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SnowStreak", "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "url": "https://getsnowstreak.app/nb/", "description": "Seks uker med korte økter med egen kroppsvekt gir skitrening før sesongen. Etterpå logger du hver skidag og ser hva sesongkortet koster per dag.", "image": "https://getsnowstreak.app/assets/img/icon-192.png", "installUrl": "https://apps.apple.com/app/id6821138329", "inLanguage": "nb", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Mendi Tekstilwaren"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "nb", "mainEntity": [{"@type": "Question", "name": "Trenger jeg treningssenter eller utstyr?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Alle øktene bruker bare kroppsvekten. Du trenger litt gulvplass og en vegg til veggsitt."}}, {"@type": "Question", "name": "Passer den for snowboardkjørere?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Øktene trener beinstyrke, knestabilitet og utholdenhet, som du trenger like mye på brett som på ski, og loggen teller en brettdag som alle andre."}}, {"@type": "Question", "name": "Sporer SnowStreak turene mine med GPS?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Du logger hver dag selv med ett trykk. Ingen posisjon i bakgrunnen, og appen virker helt uten nett."}}, {"@type": "Question", "name": "Det er under seks uker til første skidag. Er det for sent?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Start denne uka. Nedtellingen på startskjermen viser hvor mye tid du har, og hver uke med beintrening hjelper på dag én."}}, {"@type": "Question", "name": "Hva koster Premium?", "acceptedAnswer": {"@type": "Answer", "text": "Det finnes et årsabonnement med 7 dagers gratis prøveperiode og et engangskjøp for livstid. Prisene varierer fra land til land og vises i appen før du kjøper. Du kan si opp årsabonnementet når du vil i innstillingene for App Store."}}, {"@type": "Question", "name": "Finnes det en Android-versjon?", "acceptedAnswer": {"@type": "Answer", "text": "SnowStreak finnes nå for iPhone. Android-versjonen er på vei til Google Play."}}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Hopp til innholdet</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/nb/"><img src="/assets/img/icon-192.webp" width="32" height="32" alt="" /> SnowStreak</a>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#before">Før sesongen</a>
+      <a href="#season">Sesonglogg</a>
+      <a href="#pricing">Premium</a>
+      <a href="#faq">Spørsmål</a>
+    </nav>
+    <details class="langs">
+      <summary title="Språk">NB</summary>
+      <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/nb/" hreflang="nb" lang="nb" aria-current="page">Norsk</a></li><li><a href="/fi/" hreflang="fi" lang="fi">Suomi</a></li></ul>
+    </details>
+    <a class="top-cta" href="https://apps.apple.com/app/id6821138329" rel="noopener">Last ned til iPhone</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero night">
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Skitrening og sesonglogg</p>
+        <h1>Vær klar til <em>første tur.</em></h1>
+        <p class="lede">Hver sesong starter likt: tre turer, så er beina tomme. SnowStreak gir deg seks uker med korte økter med egen kroppsvekt før første skidag, og logger deretter hver dag du står på ski.</p>
+        <div class="stores"><a class="store" href="https://apps.apple.com/app/id6821138329" rel="noopener"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span>Last ned i App Store</span></a><span class="soon">Android: kommer til Google Play</span></div>
+        <p class="note">Gratis å starte. Ingen konto. Virker uten nett.</p>
+
+        <form class="count" id="count" onsubmit="return false">
+          <label for="first-day">Din første skidag</label>
+          <div class="count-row">
+            <input type="date" id="first-day" />
+            <output for="first-day" class="count-num"><b id="count-days">–</b> <span>dager til første tur</span></output>
+          </div>
+          <p class="count-msg" id="count-msg" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="hero-phone">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="phone">
+          <img src="/assets/img/screens/nb/streak-780.webp" srcset="/assets/img/screens/nb/streak-390.webp 390w, /assets/img/screens/nb/streak-780.webp 780w" sizes="(max-width: 900px) 70vw, 340px" width="390" height="848" fetchpriority="high" alt="Startskjermen i SnowStreak: 38 dager til første tur, 14 av 18 økter fullført, 4 ukers rekke og neste økt, Spenst og utholdenhet, 22 minutter." />
+        </div>
+      </div>
+    </div>
+    <svg class="ridges night-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
+  </section>
+
+  <section class="before night-deep" id="before">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">Før sesongen</p>
+        <h2>Seks uker. Tre økter i uken. Uten treningssenter.</h2>
+        <p class="lede">Tre økter på rundgang bygger beinstyrken, knestabiliteten og utholdenheten du trenger for en hel ettermiddag i bakken.</p>
+        <ol class="points">
+          <li><b>17 til 22 minutter</b><span>Kort nok til å ta før jobb. Øktene blir litt lengre utover i ukene.</span></li>
+          <li><b>Veiledet økt</b><span>Timer for arbeid og pause, demonstrasjon av øvelsen og ett tips per bevegelse. Knebøy med hopp, skøytehopp, veggsitt.</span></li>
+          <li><b>Nybegynner eller viderekommen</b><span>Hver økt finnes i begge varianter. Bytt når du vil.</span></li>
+          <li><b>En rekke som teller uker</b><span>Tre økter i løpet av uka holder den i live, så en hviledag bryter den aldri.</span></li>
+        </ol>
+      </div>
+      <div class="duo">
+        <div class="phone"><img src="/assets/img/screens/nb/program-390.webp" srcset="/assets/img/screens/nb/program-390.webp 390w, /assets/img/screens/nb/program-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Skjermen for 6-ukersprogrammet: uke 5 og 6 med økt A Beinstyrke, økt B Balanse og knær og økt C Spenst og utholdenhet, 22 minutter." /></div>
+        <div class="phone"><img src="/assets/img/screens/nb/session-390.webp" srcset="/assets/img/screens/nb/session-390.webp 390w, /assets/img/screens/nb/session-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Treningsskjerm: Knebøy med hopp med demonstrasjon, timer på 47 sekunder, runde 1 av 4, deretter Skøytehopp." /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flip" aria-labelledby="flip-h">
+    <div class="wrap flip-copy">
+      <p class="kicker">Sesongstart</p>
+      <h2 id="flip-h">På dag én bytter appen side.</h2>
+      <p class="lede">Treningen gir plass til sesongloggen. Samme app, ingenting å stille inn.</p>
+    </div>
+    <div class="sun" aria-hidden="true"></div>
+    <svg class="ridges day-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
+  </section>
+
+  <section class="season day" id="season">
+    <div class="wrap split rev">
+      <div class="duo">
+        <div class="phone"><img src="/assets/img/screens/nb/plan-390.webp" srcset="/assets/img/screens/nb/plan-390.webp 390w, /assets/img/screens/nb/plan-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Sesongskjermen: 14 skidager, 18 € per skidag, kortet er nedbetalt, 255 € spart mot dagskort." /></div>
+        <div class="phone"><img src="/assets/img/screens/nb/log-390.webp" srcset="/assets/img/screens/nb/log-390.webp 390w, /assets/img/screens/nb/log-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Liste over siste skidager: Val d&#x27;Isère, Méribel, Les Arcs, Tignes og La Plagne med dato, ikon for forhold og stjerner." /></div>
+      </div>
+      <div>
+        <p class="kicker">I sesongen</p>
+        <h2>Logg en skidag med ett trykk. Se hva sesongkortet er verdt.</h2>
+        <p class="lede">Dato, anlegg, forhold, vurdering og et notat om du vil. SnowStreak regner på nytt ved hver registrering.</p>
+        <ol class="points">
+          <li><b>Kostnad per skidag</b><span>Prisen på kortet delt på dagene du faktisk har stått, oppdatert ved hver registrering.</span></li>
+          <li><b>Dagen kortet er nedbetalt</b><span>Dagen sesongkortet slår dagskort, og hva du sparer etter det.</span></li>
+          <li><b>Sesongoppsummering på ett kort</b><span>Dager, anlegg, beste dag og kostnad per dag på ett kort du kan dele.</span></li>
+          <li><b>CSV-eksport</b><span>Alle skidagene dine, til å ta vare på i et regneark.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <form class="calc" id="calc" onsubmit="return false">
+        <h3>Lønner sesongkortet seg?</h3>
+        <div class="calc-in">
+          <label>Sesongkort <input type="number" inputmode="decimal" min="0" step="1" id="c-pass" value="7000" /></label>
+          <label>Dagskort <input type="number" inputmode="decimal" min="0" step="1" id="c-ticket" value="700" /></label>
+          <label>Dager du skal stå <input type="number" inputmode="numeric" min="1" max="200" step="1" id="c-days" value="10" /></label>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <p class="calc-big" id="c-even"></p>
+          <p id="c-line"></p>
+          <div class="track" aria-hidden="true"><i id="c-bar"></i><s id="c-mark"></s></div>
+        </div>
+        <p class="calc-note">Et grovt regnestykke her. I appen brukes de faktiske dagene dine.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="privacy day-alt">
+    <div class="wrap">
+      <p class="kicker">Privat fra bunnen av</p>
+      <h2>Ingen GPS-sporing.</h2>
+      <ul class="trio">
+        <li><b>Ingen konto</b><span>Ingenting å registrere seg for. Åpne og start.</span></li>
+        <li><b>På telefonen din</b><span>Økter, sesongkort og skidager blir liggende på enheten. Ingen posisjon i bakgrunnen, ingen analyseprofil.</span></li>
+        <li><b>Virker uten nett</b><span>I fjellet, der dekningen ofte svikter.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pricing day" id="pricing">
+    <div class="wrap">
+      <p class="kicker">Premium</p>
+      <h2>Start gratis. Lås opp hele sesongen.</h2>
+      <div class="plans">
+        <div class="plan"><h3>Gratis</h3><ul><li>Uke 1 av programmet</li><li>Ukesrekke og nedtelling</li><li>Dine 5 første skidager</li></ul></div>
+        <div class="plan pro"><h3>Premium</h3><ul><li>Uke 2 til 6</li><li>Ubegrenset med skidager</li><li>Kostnad per dag og nedbetaling</li><li>Sesongoppsummering på ett kort</li><li>CSV-eksport</li></ul><p>Årsabonnement med 7 dagers gratis prøveperiode, eller et engangskjøp for livstid. Prisen i ditt land vises i appen før du kjøper.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq day-alt" id="faq">
+    <div class="wrap narrow">
+      <h2>Spørsmål</h2>
+      <details><summary>Trenger jeg treningssenter eller utstyr?</summary><p>Nei. Alle øktene bruker bare kroppsvekten. Du trenger litt gulvplass og en vegg til veggsitt.</p></details><details><summary>Passer den for snowboardkjørere?</summary><p>Ja. Øktene trener beinstyrke, knestabilitet og utholdenhet, som du trenger like mye på brett som på ski, og loggen teller en brettdag som alle andre.</p></details><details><summary>Sporer SnowStreak turene mine med GPS?</summary><p>Nei. Du logger hver dag selv med ett trykk. Ingen posisjon i bakgrunnen, og appen virker helt uten nett.</p></details><details><summary>Det er under seks uker til første skidag. Er det for sent?</summary><p>Nei. Start denne uka. Nedtellingen på startskjermen viser hvor mye tid du har, og hver uke med beintrening hjelper på dag én.</p></details><details><summary>Hva koster Premium?</summary><p>Det finnes et årsabonnement med 7 dagers gratis prøveperiode og et engangskjøp for livstid. Prisene varierer fra land til land og vises i appen før du kjøper. Du kan si opp årsabonnementet når du vil i innstillingene for App Store.</p></details><details><summary>Finnes det en Android-versjon?</summary><p>SnowStreak finnes nå for iPhone. Android-versjonen er på vei til Google Play.</p></details>
+    </div>
+  </section>
+
+  
+
+  <section class="final night">
+    <svg class="ridges top-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
+    <div class="wrap final-in">
+      <h2>Sesongen er nærmere enn du tror.</h2>
+      <p class="lede">Om seks uker kan det være du som maser om en tur til.</p>
+      <div class="stores"><a class="store" href="https://apps.apple.com/app/id6821138329" rel="noopener"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span>Last ned i App Store</span></a><span class="soon">Android: kommer til Google Play</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="brand"><img src="/assets/img/icon-192.webp" width="28" height="28" alt="" loading="lazy" /> SnowStreak</p>
+      <p>Trening før sesongen og logg over skidagene.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Personvern</a>
+      <a href="/support/">Støtte</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Bruksvilkår</a>
+    </nav>
+    <ul class="foot-langs" aria-label="Språk"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/nb/" hreflang="nb" lang="nb" aria-current="page">Norsk</a></li><li><a href="/fi/" hreflang="fi" lang="fi">Suomi</a></li></ul>
+  </div>
+  <p class="wrap fine">Et treningsverktøy, ikke medisinske råd. Stopp hvis noe gjør vondt, og snakk med lege først hvis du er på vei tilbake etter en kneskade.</p>
+</footer>
+
+<div class="sticky-cta"><a href="https://apps.apple.com/app/id6821138329" rel="noopener">Last ned til iPhone</a></div>
+
+<script type="application/json" id="i18n">{"ok": "Start seksukersprogrammet senest <b>{date}<\/b>, så stiller du forberedt.", "late": "Under seks uker igjen. Start denne uka, så rekker du <b>{weeks} av 6 uker<\/b> før første tur.", "now": "Det er like rundt hjørnet. Noen få økter er bedre enn å møte utrent. Start i dag.", "past": "Den datoen er passert. Velg første dag neste sesong.", "even": "Sesongkortet har betalt seg på <b>dag {n}<\/b>.", "saved": "Dager: {days}. <b>{cost}<\/b> per skidag, {saved} spart mot dagskort.", "short": "Dager: {days}. <b>{cost}<\/b> per skidag. Dagskort hadde vært {extra} billigere. Skidager som gjenstår før kortet er nedbetalt: {more}.", "bad": "Skriv inn prisen på sesongkortet og på et dagskort.", "ride_h": "Ski eller snowboard?", "ride_p": "Velg, og bla deg ned bakken.", "ride_ski": "Ski", "ride_board": "Snowboard", "ride_skip": "Hopp over", "unit_one": "dag til første tur", "lang": "nb", "currency": "NOK"}</script>
+<script type="module" src="/assets/js/site.js"></script>
+</body>
+</html>
