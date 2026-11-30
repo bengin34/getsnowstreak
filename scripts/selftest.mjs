@@ -31,6 +31,8 @@ assert.equal(slalomPath(2), 'M50,0 C82,125 82,375 50,500 C18,625 18,875 50,1000'
       assert.match(url, /[?&]ct=web-site(&|$)/, `${file}: ${url}`);
       links++;
     }
+    // home + guide pages carry the banner; privacy/support/404 never did
+    if (!/^(privacy\/|support\/|404\.html$)/.test(file)) assert.match(page, /name="apple-itunes-app"/, `${file}: no Smart App Banner`);
     for (const [, banner] of page.matchAll(/name="apple-itunes-app" content="([^"]*)"/g)) {
       assert.match(banner, /^app-id=6821138329, affiliate-data=(pt=\d+&)?ct=web-site$/, file);
     }
