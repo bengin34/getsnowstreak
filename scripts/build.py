@@ -15,11 +15,14 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = json.loads((ROOT / "site.json").read_text())
 URL = SITE["url"].rstrip("/")
 LANGS = SITE["langs"]
+# Smart App Banner affiliate-data takes only the campaign params (pt, ct), not the link's mt
+BANNER_DATA = "&".join(p for p in urlsplit(SITE["ios_url"]).query.split("&") if not p.startswith("mt="))
 NAMES = {"en": "English", "de": "Deutsch", "fr": "Français", "it": "Italiano", "es": "Español",
          "nl": "Nederlands", "pl": "Polski", "sv": "Svenska",
          "cs": "Čeština", "nb": "Norsk", "fi": "Suomi"}
@@ -184,7 +187,7 @@ def guide_chrome(lang, t, ts, canonical, alternates, title, description, main, s
     v = {k: html.escape(str(t[k])) for k in ("lang", "og_locale", "skip", "lang_label", "cta_ios_short", "foot_tag",
                                              "foot_privacy", "foot_support", "foot_eula", "foot_health", "guides_nav")}
     v.update(
-        url=URL, canonical=canonical, home=home_path(lang), ios_url=SITE["ios_url"], lang_code=lang.upper(),
+        url=URL, canonical=canonical, home=home_path(lang), ios_url=SITE["ios_url"], banner_data=BANNER_DATA, lang_code=lang.upper(),
         guides_url=guides_dir(lang, t), page_title=html.escape(title), page_description=html.escape(description),
         og_type=og_type, main=main, schema=json.dumps(schema, ensure_ascii=False).replace("</", "<\\/"),
         hreflang="\n".join([f'<link rel="alternate" hreflang="{l}" href="{URL}{p}" />' for l, p in alternates.items()]
@@ -252,7 +255,7 @@ def build_home(lang, t, tpl, block=""):
     v = {k: (val if k in RAW else html.escape(str(val))) for k, val in t.items() if not isinstance(val, (list, dict))}
     canonical = URL + home_path(lang)
     v.update(
-        url=URL, canonical=canonical, home=home_path(lang), ios_url=SITE["ios_url"],
+        url=URL, canonical=canonical, home=home_path(lang), ios_url=SITE["ios_url"], banner_data=BANNER_DATA,
         screens="/assets/img/screens" if lang == "en" else f"/assets/img/screens/{lang}",
         lang_code=lang.upper(), guides_block=block, ridges=ridges("night-ridges"), ridges_day=ridges("day-ridges"),
         ridges_top=ridges("top-ridges"), store_buttons=store_buttons(t),

@@ -19,6 +19,8 @@
 - [x] nl, pl, sv home pages with localized screens (MEN-1487, 2026-11-28). No guides in these three yet.
 - [x] Guides round 4 (MEN-1494): calories, slope colours, FIS rules, packing list, boot shin pain x en/de/fr/it/es, 2026-11-29. 7 topics left in `content/PLAN.md` round 4. Check GSC clicks 2027-01-28.
 - [x] cs, nb, fi home pages with localized screens (MEN-1497, 2026-11-29). No guides in these three yet.
+- [x] App Store campaign link `ct=web-site` on every CTA + Smart App Banner (MEN-1527, 2026-11-30). Source: `mklink snowstreak web site`.
+- [ ] Owner: add `providerToken` (pt) to `ops/marketing/links.json`, rerun mklink, copy URL to `site.json`, rebuild. Without pt App Analytics may not attribute `ct`. Check campaign views 2026-12-24.
 
 ## Run log
 | Date | Work | Skills | Notes |
@@ -36,3 +38,4 @@
 | 2026-11-28 | nl, pl, sv home pages + 5 localized screens each (MEN-1487); guides index hreflang limited to languages with guides | ecc:seo, ecc:article-writing, ecc:brand-voice | build 245 pages, selftest pass, 0 broken links from new pages, 390px no overflow |
 | 2026-11-29 | Guides round 4 (MEN-1494): 5 on-snow basics x 5 langs (25 pages); 12 topics added to plan | ecc:seo, ecc:article-writing, ecc:brand-voice, ecc:market-research | `--check` 0 warnings, build 270 pages, selftest pass, 0 broken internal links; no volume data, no native review |
 | 2026-11-29 | cs, nb, fi home pages + 5 localized screens each (MEN-1497); countdown `unit_few` for cs 2–4 | ecc:seo, ecc:article-writing, ecc:brand-voice, impeccable | build 273 pages, selftest pass, 0 broken links from new pages, 390px no overflow; no native review |
+| 2026-11-30 | App Store campaign links (MEN-1527): `ct=web-site` on every App Store link and Smart App Banner | ecc:seo | build + selftest pass; `pt` still missing |

@@ -1,6 +1,6 @@
 // node scripts/selftest.mjs
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { daysUntil, defaultFirstDay, passMath, slalomPath, stuntFrames } from '../assets/js/site.js';
 
 assert.equal(daysUntil(new Date(2026, 11, 13), new Date(2026, 10, 2)), 41);
@@ -20,6 +20,24 @@ assert.equal(slalomPath(2), 'M50,0 C82,125 82,375 50,500 C18,625 18,875 50,1000'
   assert.equal(r.frames.at(-1).offset, 1);
   assert.match(r.frames[6].transform, /translate\(200\.0px, -80\.0px\) rotate\(-180\.0deg\)/); // apex: 4*50*.25 + 30 above
   assert.deepEqual(r.landings, [{ t: 400, x: 300, y: 0 }]);
+}
+// MEN-1527: every App Store link and Smart App Banner on the built pages carries the site campaign
+{
+  const root = new URL('../', import.meta.url);
+  let links = 0;
+  for (const file of readdirSync(root, { recursive: true }).filter((f) => f.endsWith('.html') && !/^(templates|scripts|graphify-out)\//.test(f))) {
+    const page = readFileSync(new URL(file, root), 'utf8');
+    for (const [url] of page.matchAll(/https:\/\/apps\.apple\.com\/[^"<> ]*/g)) {
+      assert.match(url, /[?&]ct=web-site(&|$)/, `${file}: ${url}`);
+      links++;
+    }
+    // home + guide pages carry the banner; privacy/support/404 never did
+    if (!/^(privacy\/|support\/|404\.html$)/.test(file)) assert.match(page, /name="apple-itunes-app"/, `${file}: no Smart App Banner`);
+    for (const [, banner] of page.matchAll(/name="apple-itunes-app" content="([^"]*)"/g)) {
+      assert.match(banner, /^app-id=6821138329, affiliate-data=(pt=\d+&)?ct=web-site$/, file);
+    }
+  }
+  assert.ok(links > 0);
 }
 // MEN-1497: countdown + calculator on the built home pages, through a minimal DOM stub
 {
