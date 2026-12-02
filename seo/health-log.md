@@ -6,3 +6,9 @@
 - GSC: no data. Token OK, but the site list for the service account is empty (property not added / no access).
 - Fixed: sitemap `lastmod` was the build date on every URL (now the guide's `updated`; home/index = newest guide; privacy/support omitted). Added OG + Twitter tags to privacy, support, 404.
 - Left: (1) add the Search Console service account, submit sitemap (owner); (2) Bing Webmaster (owner); (3) 3 round-3 guides still en only (MEN-1047); (4) localized screenshots; (5) Impressum (owner). 2 to 5 are tracked in `MARKETING_TODO.md` or Linear.
+
+## 2026-12-02 (MEN-1563)
+- Crawl, 273 URLs: FATAL 0, REVENUE 0, FLUFF 0 (was 230 URLs / 0 / 0 on 2026-11-25). No regressions.
+- GSC: no data. Site list for the service account still empty (property not added).
+- Fixed: nothing; no issues found.
+- Left: (1) add Search Console service account + submit sitemap (owner); (2) Bing Webmaster (owner); (3) Impressum (owner); (4) 7 round-4 guide topics in `content/PLAN.md`; (5) guides only en/de/fr/it/es (nl/pl/sv/cs/nb/fi home only).
