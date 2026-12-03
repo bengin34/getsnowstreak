@@ -2,7 +2,7 @@
 """Render the static site from templates/ + i18n/*.json + site.json.
 
 Usage: python3 scripts/build.py
-Writes index.html (en), <lang>/index.html, privacy/, support/, 404.html,
+Writes index.html (en), <lang>/index.html, privacy/, support/, impressum/, 404.html,
 sitemap.xml, robots.txt and CNAME into the repo root (GitHub Pages serves root).
 Guides: every content/<topic>.json becomes /guides/<slug>/ (en) and /<lang>/<guides_path>/<slug>/.
 Usage: python3 scripts/build.py --check content/<topic>.json   validates one guide, writes nothing.
@@ -25,7 +25,7 @@ LANGS = SITE["langs"]
 BANNER_DATA = "&".join(p for p in urlsplit(SITE["ios_url"]).query.split("&") if not p.startswith("mt="))
 NAMES = {"en": "English", "de": "Deutsch", "fr": "Français", "it": "Italiano", "es": "Español",
          "nl": "Nederlands", "pl": "Polski", "sv": "Svenska",
-         "cs": "Čeština", "nb": "Norsk", "fi": "Suomi"}
+         "cs": "Čeština", "nb": "Norsk", "fi": "Suomi", "tr": "Türkçe"}
 RAW = {"hero_h1"}  # keys whose value is trusted inline HTML
 
 RIDGE_FAR = "M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"
@@ -256,7 +256,8 @@ def build_home(lang, t, tpl, block=""):
     canonical = URL + home_path(lang)
     v.update(
         url=URL, canonical=canonical, home=home_path(lang), ios_url=SITE["ios_url"], banner_data=BANNER_DATA,
-        screens="/assets/img/screens" if lang == "en" else f"/assets/img/screens/{lang}",
+        # languages without their own captures yet fall back to the en screens
+        screens=f"/assets/img/screens/{lang}" if lang != "en" and (ROOT / f"assets/img/screens/{lang}").is_dir() else "/assets/img/screens",
         lang_code=lang.upper(), guides_block=block, ridges=ridges("night-ridges"), ridges_day=ridges("day-ridges"),
         ridges_top=ridges("top-ridges"), store_buttons=store_buttons(t),
         hreflang="\n".join([f'<link rel="alternate" hreflang="{l}" href="{URL}{home_path(l)}" />' for l in LANGS]
@@ -333,6 +334,7 @@ def main():
     pages = {
         "privacy": ("Privacy policy", "How SnowStreak handles your data: no account, no analytics, no location tracking. Everything stays on your device."),
         "support": ("Support", "Get help with SnowStreak: contact, restoring purchases, cancelling the yearly plan, refunds and moving to a new phone."),
+        "impressum": ("Impressum", "Impressum (legal notice) for SnowStreak: publisher, address and contact details under § 5 DDG."),
     }
     for slug, (title, desc) in pages.items():
         body = fill((ROOT / f"templates/pages/{slug}.html").read_text(), SITE, slug)
