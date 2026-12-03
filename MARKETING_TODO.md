@@ -5,7 +5,7 @@
 - [x] Repo bengin34/getsnowstreak, Pages on main / root, custom domain set (2026-11-02).
 - [x] Porkbun DNS → GitHub Pages, cert issued, HTTPS enforced (2026-11-02).
 - [ ] Decide support email (currently support@qrodesk.com, the app's address in `APPS/snowstreak/src/content/links.ts`).
-- [ ] Impressum: German commercial site needs one (§5 DDG). Not shipped; add `/impressum/` with publisher details.
+- [x] Impressum `/impressum/` (§5 DDG), linked in every footer (2026-12-03).
 - [ ] After launch: point App Store Connect privacy/support URLs and the app's `PRIVACY_URL` to the new domain (currently qrodesk.com).
 - [ ] Google Play live → `play_live: true`, rebuild.
 - [ ] Replace store button with Apple's official "Download on the App Store" badge artwork if desired.
@@ -17,8 +17,9 @@
 - [x] Guides round 2: 30 new en guides (2026-11-04). Translated to de/fr/it/es (MEN-133, 2026-11-12). Open: refresh pass prices each autumn.
 - [x] Guides round 3 (MEN-1040): 8 en trip-planning guides (when/where/where to stay), 2026-11-20. Translated to de/fr/it/es (MEN-1081 + MEN-1047, 2026-11-26).
 - [x] nl, pl, sv home pages with localized screens (MEN-1487, 2026-11-28). No guides in these three yet.
-- [x] Guides round 4 (MEN-1494): calories, slope colours, FIS rules, packing list, boot shin pain x en/de/fr/it/es, 2026-11-29. 7 topics left in `content/PLAN.md` round 4. Check GSC clicks 2027-01-28.
+- [x] Guides round 4 (MEN-1494): calories, slope colours, FIS rules, packing list, boot shin pain x en/de/fr/it/es, 2026-11-29. Round 4 finished 2026-12-03 (7 more topics x 5 langs). Check GSC clicks 2027-01-28.
 - [x] cs, nb, fi home pages with localized screens (MEN-1497, 2026-11-29). No guides in these three yet.
+- [x] tr home page (2026-12-03). No tr screen captures yet: build falls back to en screens. Owner: capture `assets/img/screens/tr/`.
 - [x] App Store campaign link `ct=web-site` on every CTA + Smart App Banner (MEN-1527, 2026-11-30). Source: `mklink snowstreak web site`.
 - [ ] Owner: add `providerToken` (pt) to `ops/marketing/links.json`, rerun mklink, copy URL to `site.json`, rebuild. Without pt App Analytics may not attribute `ct`. Check campaign views 2026-12-24.
 
@@ -39,3 +40,4 @@
 | 2026-11-29 | Guides round 4 (MEN-1494): 5 on-snow basics x 5 langs (25 pages); 12 topics added to plan | ecc:seo, ecc:article-writing, ecc:brand-voice, ecc:market-research | `--check` 0 warnings, build 270 pages, selftest pass, 0 broken internal links; no volume data, no native review |
 | 2026-11-29 | cs, nb, fi home pages + 5 localized screens each (MEN-1497); countdown `unit_few` for cs 2–4 | ecc:seo, ecc:article-writing, ecc:brand-voice, impeccable | build 273 pages, selftest pass, 0 broken links from new pages, 390px no overflow; no native review |
 | 2026-11-30 | App Store campaign links (MEN-1527): `ct=web-site` on every App Store link and Smart App Banner | ecc:seo | build + selftest pass; `pt` still missing |
+| 2026-12-03 | Round 4 finished: 7 guides x en/de/fr/it/es (35 pages); tr home (en screen fallback); `/impressum/` + footer link; qrodesk.com/snowstreak/ now redirects here (qrodesk repo) | no ecc:* skills in this session; 7 writer subagents | `--check` 0 warnings on all 7, selftest pass; tr copy not native-reviewed |

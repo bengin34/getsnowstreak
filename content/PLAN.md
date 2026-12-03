@@ -80,3 +80,4 @@ Round-1 to round-3 backlog was empty. Topics picked for informational search int
 | id | en | de | fr | it | es |
 |---|---|---|---|---|---|
 | round-4: calories, slope-colours, fis-rules, packing-list, boot-shin-pain | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 |
+| round-4: lower-back-pain, altitude-sickness, how-long-to-learn, skiing-vs-snowboarding, what-to-wear, glute-exercises, training-for-kids | written 2026-12-03 | written 2026-12-03 | written 2026-12-03 | written 2026-12-03 | written 2026-12-03 |
