@@ -81,3 +81,19 @@ Round-1 to round-3 backlog was empty. Topics picked for informational search int
 |---|---|---|---|---|---|
 | round-4: calories, slope-colours, fis-rules, packing-list, boot-shin-pain | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 | written 2026-11-29 |
 | round-4: lower-back-pain, altitude-sickness, how-long-to-learn, skiing-vs-snowboarding, what-to-wear, glute-exercises, training-for-kids | written 2026-12-03 | written 2026-12-03 | written 2026-12-03 | written 2026-12-03 | written 2026-12-03 |
+
+## Round 5 — on-snow comfort & gear (MEN-1656, 2026-12-06)
+
+Backlog was empty; topics picked for informational intent with no existing guide (no measured volume).
+
+| id | Seed keywords (en) |
+|---|---|
+| `ski-hydration-nutrition` | what to eat when skiing |
+| `ski-helmet-fit` | how should a ski helmet fit |
+| `ski-lessons-beginners` | ski lessons for beginners, group or private |
+| `ski-sun-protection` | sunburn skiing, snow blindness |
+| `ski-cold-hands-feet` | cold hands/feet skiing |
+
+| id | en | de | fr | it | es |
+|---|---|---|---|---|---|
+| round-5: all 5 | written 2026-12-06 | written 2026-12-06 | written 2026-12-06 | written 2026-12-06 | written 2026-12-06 |
