@@ -12,3 +12,9 @@
 - GSC: no data. Site list for the service account still empty (property not added).
 - Fixed: nothing; no issues found.
 - Left: (1) add Search Console service account + submit sitemap (owner); (2) Bing Webmaster (owner); (3) Impressum (owner); (4) 7 round-4 guide topics in `content/PLAN.md`; (5) guides only en/de/fr/it/es (nl/pl/sv/cs/nb/fi home only).
+
+## 2026-12-12 (MEN-1726)
+- Crawl, 335 URLs: FATAL 0, REVENUE 1, FLUFF 0 (was 273 / 0 / 0 on 2026-12-02). Only hit: THIN `/impressum/` (85 words). Legal page, short by nature; left as is.
+- GSC: no data. Impersonated token request failed (401 invalid credentials); property was also never added.
+- Fixed: nothing; no regressions.
+- Left: (1) add Search Console service account + submit sitemap (owner); (2) Bing Webmaster (owner); (3) 7 round-4 guide topics in `content/PLAN.md`; (4) guides only en/de/fr/it/es.
