@@ -97,3 +97,28 @@ Backlog was empty; topics picked for informational intent with no existing guide
 | id | en | de | fr | it | es |
 |---|---|---|---|---|---|
 | round-5: all 5 | written 2026-12-06 | written 2026-12-06 | written 2026-12-06 | written 2026-12-06 | written 2026-12-06 |
+
+## Round 6 — gear choices & mountain safety (MEN-1745, 2026-12-13)
+
+Backlog was empty; topics picked for informational intent with no existing guide (no measured volume, no SERP check: cloud run had no web access). Confirm local phrasing before fixing title/H1/slug. Sources must be opened before writing.
+
+| id | Intent | Seed keywords (en) | App tie-in | Links to |
+|---|---|---|---|---|
+| `avalanche-danger-scale` | what danger levels 1-5 mean for a resort skier | avalanche danger scale, avalanche levels explained | ski day log (conditions) | fis-ski-rules, ski-slope-colours, plan |
+| `ski-goggle-lens-guide` | which lens for which light | ski goggle lens colour, VLT categories | ski day log (conditions) | ski-sun-protection, ski-helmet-fit, plan |
+| `how-to-ride-a-chairlift` | first chairlift / drag lift without falling | how to get on a chairlift, how to use a drag lift | beginner level | ski-lessons-beginners, beginner-first-ski-trip, plan |
+| `ski-size-chart` | what length skis | what size skis do I need, ski length chart | beginner level | how-long-to-learn-to-ski, ski-lessons-beginners, plan |
+| `ski-boot-fit` | how ski boots should fit, mondopoint | how should ski boots fit, ski boot size chart | Session B balance | ski-boot-shin-pain, ski-ankle-mobility, plan |
+| `rent-or-buy-skis` | rent vs buy gear, no prices | rent or buy skis, is it worth buying skis | cost per ski day | ski-cost-per-day, ski-season-budget, plan |
+| `how-often-to-wax-skis` | wax and edge care intervals | how often to wax skis, ski edge sharpening | ski day log (day count) | ski-day-log, how-many-ski-days-per-season, plan |
+| `ski-binding-din-setting` | what the DIN number means, who sets it | DIN setting ski bindings, ski binding release | Session B balance & knees | ski-knee-injury-prevention, first-day-back-on-skis, plan |
+| `skiing-with-glasses` | OTG goggles, contacts, inserts | skiing with glasses, OTG ski goggles | countdown | ski-sun-protection, ski-helmet-fit, plan |
+| `off-piste-skiing-beginners` | first off-piste day, guide, gear | off piste skiing for beginners | Session C power & endurance | fis-ski-rules, ski-plyometrics, plan |
+| `ski-touring-fitness` | training for uphill skiing | ski touring fitness, ski touring training | 6-week plan | ski-cardio-training, ski-altitude-sickness, plan |
+
+| id | en | de | fr | it | es |
+|---|---|---|---|---|---|
+| round-6: avalanche-danger-scale, ski-goggle-lens-guide | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 |
+| round-6: other 9 | open | open | open | open | open |
+
+avalanche.org returns 403 to scripted fetches; use avalanches.org + slf.ch.
