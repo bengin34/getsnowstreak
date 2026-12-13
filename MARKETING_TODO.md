@@ -19,6 +19,7 @@
 - [x] nl, pl, sv home pages with localized screens (MEN-1487, 2026-11-28). No guides in these three yet.
 - [x] Guides round 4 (MEN-1494): calories, slope colours, FIS rules, packing list, boot shin pain x en/de/fr/it/es, 2026-11-29. Round 4 finished 2026-12-03 (7 more topics x 5 langs). Check GSC clicks 2027-01-28.
 - [x] Guides round 5 (MEN-1656): hydration, helmet fit, ski lessons, sun protection, cold hands/feet x en/de/fr/it/es, 2026-12-06. Check GSC clicks 2027-02-04.
+- [x] Guides round 6 start (MEN-1745): avalanche danger scale, goggle lens guide x en/de/fr/it/es, 2026-12-13. 9 topics open in `content/PLAN.md`. Check GSC clicks 2027-02-11.
 - [x] cs, nb, fi home pages with localized screens (MEN-1497, 2026-11-29). No guides in these three yet.
 - [x] tr home page (2026-12-03). No tr screen captures yet: build falls back to en screens. Owner: capture `assets/img/screens/tr/`.
 - [x] App Store campaign link `ct=web-site` on every CTA + Smart App Banner (MEN-1527, 2026-11-30). Source: `mklink snowstreak web site`.
@@ -43,3 +44,4 @@
 | 2026-11-30 | App Store campaign links (MEN-1527): `ct=web-site` on every App Store link and Smart App Banner | ecc:seo | build + selftest pass; `pt` still missing |
 | 2026-12-03 | Round 4 finished: 7 guides x en/de/fr/it/es (35 pages); tr home (en screen fallback); `/impressum/` + footer link; qrodesk.com/snowstreak/ now redirects here (qrodesk repo) | no ecc:* skills in this session; 7 writer subagents | `--check` 0 warnings on all 7, selftest pass; tr copy not native-reviewed |
 | 2026-12-06 | Guides round 5 (MEN-1656): 5 topics x 5 langs (25 pages) | ecc:seo, ecc:article-writing, ecc:brand-voice (applied via writer subagents) | `--check` 0 warnings, build 335 pages, selftest pass; no volume data, no native review |
+| 2026-12-13 | Guides round 6 (MEN-1745): 2 topics x 5 langs | ecc:seo, ecc:article-writing, ecc:brand-voice | `--check` 0 warnings, build 345 pages, selftest ok |

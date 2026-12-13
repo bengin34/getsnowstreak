@@ -100,7 +100,7 @@ Backlog was empty; topics picked for informational intent with no existing guide
 
 ## Round 6 — gear choices & mountain safety (MEN-1745, 2026-12-13)
 
-Backlog was empty; topics picked for informational intent with no existing guide (no measured volume, no SERP check: cloud run had no web access). Confirm local phrasing before fixing title/H1/slug. None written yet.
+Backlog was empty; topics picked for informational intent with no existing guide (no measured volume, no SERP check: cloud run had no web access). Confirm local phrasing before fixing title/H1/slug. Sources must be opened before writing.
 
 | id | Intent | Seed keywords (en) | App tie-in | Links to |
 |---|---|---|---|---|
@@ -118,6 +118,7 @@ Backlog was empty; topics picked for informational intent with no existing guide
 
 | id | en | de | fr | it | es |
 |---|---|---|---|---|---|
-| round-6: all 11 | open | open | open | open | open |
+| round-6: avalanche-danger-scale, ski-goggle-lens-guide | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 |
+| round-6: other 9 | open | open | open | open | open |
 
-Source leads, not opened (hosts blocked in the cloud run): avalanches.org (EAWS danger scale), slf.ch (danger levels), avalanche.org (North American scale).
+avalanche.org returns 403 to scripted fetches; use avalanches.org + slf.ch.
