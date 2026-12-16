@@ -18,3 +18,6 @@
 - GSC: no data. Impersonated token request failed (401 invalid credentials); property was also never added.
 - Fixed: nothing; no regressions.
 - Left: (1) add Search Console service account + submit sitemap (owner); (2) Bing Webmaster (owner); (3) 7 round-4 guide topics in `content/PLAN.md`; (4) guides only en/de/fr/it/es.
+
+## 2026-12-16 (MEN-1798)
+- GSC: access OK — sc-domain:getsnowstreak.app, siteRestrictedUser for agent-ops-ga SA (verified 2026-12-16 from main Mac, MEN-1729 plan).
