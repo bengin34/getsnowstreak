@@ -2,7 +2,13 @@
   "url": "https://getsnowstreak.app",
   "ios_url": "https://apps.apple.com/app/id6821138329?ct=web-site&mt=8",
   "play_url": "https://play.google.com/store/apps/details?id=com.dilaradev.snowstreak",
-  "play_live": false,
+  "play_live": true,
+  "social_links": {
+    "YouTube": "https://www.youtube.com/@snowstreak",
+    "Instagram": "https://www.instagram.com/snowstreak.app/",
+    "Facebook": "https://www.facebook.com/share/18hbrSWCze/?mibextid=wwXIfr",
+    "TikTok": "https://www.tiktok.com/@snowstreak6"
+  },
   "support_email": "support@qrodesk.com",
   "langs": ["en", "de", "fr", "it", "es", "nl", "pl", "sv", "cs", "nb", "fi", "tr"]
 }

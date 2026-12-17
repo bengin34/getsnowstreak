@@ -7,7 +7,8 @@
 - [ ] Decide support email (currently support@qrodesk.com, the app's address in `APPS/snowstreak/src/content/links.ts`).
 - [x] Impressum `/impressum/` (§5 DDG), linked in every footer (2026-12-03).
 - [ ] After launch: point App Store Connect privacy/support URLs and the app's `PRIVACY_URL` to the new domain (currently qrodesk.com).
-- [ ] Google Play live → `play_live: true`, rebuild.
+- [x] Google Play listing live → `play_live: true`, rebuild (2026-12-17).
+- [x] Add YouTube, Instagram, Facebook, TikTok links to every page footer (2026-12-17).
 - [ ] Replace store button with Apple's official "Download on the App Store" badge artwork if desired.
 
 ## Next
@@ -45,3 +46,4 @@
 | 2026-12-03 | Round 4 finished: 7 guides x en/de/fr/it/es (35 pages); tr home (en screen fallback); `/impressum/` + footer link; qrodesk.com/snowstreak/ now redirects here (qrodesk repo) | no ecc:* skills in this session; 7 writer subagents | `--check` 0 warnings on all 7, selftest pass; tr copy not native-reviewed |
 | 2026-12-06 | Guides round 5 (MEN-1656): 5 topics x 5 langs (25 pages) | ecc:seo, ecc:article-writing, ecc:brand-voice (applied via writer subagents) | `--check` 0 warnings, build 335 pages, selftest pass; no volume data, no native review |
 | 2026-12-13 | Guides round 6 (MEN-1745): 2 topics x 5 langs | ecc:seo, ecc:article-writing, ecc:brand-voice | `--check` 0 warnings, build 345 pages, selftest ok |
+| 2026-12-17 | Google Play CTA + four social profiles in every locale/footer; Android FAQ updated | ecc:seo, ecc:marketing-campaign, impeccable | 345 pages rebuilt |

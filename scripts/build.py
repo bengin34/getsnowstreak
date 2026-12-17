@@ -172,6 +172,16 @@ def store_buttons(t):
     return out
 
 
+def social_links():
+    links = SITE.get("social_links", {})
+    if not links:
+        return ""
+    items = "".join(
+        f'<a href="{html.escape(url, quote=True)}" rel="noopener noreferrer" target="_blank">{html.escape(name)}</a>'
+        for name, url in links.items() if url)
+    return f'<span class="social-links">{items}</span>'
+
+
 def guides_block(lang, t, guides, ts):
     if not guides:
         return ""
@@ -189,6 +199,7 @@ def guide_chrome(lang, t, ts, canonical, alternates, title, description, main, s
     v.update(
         url=URL, canonical=canonical, home=home_path(lang), ios_url=SITE["ios_url"], banner_data=BANNER_DATA, lang_code=lang.upper(),
         guides_url=guides_dir(lang, t), page_title=html.escape(title), page_description=html.escape(description),
+        social_links=social_links(),
         og_type=og_type, main=main, schema=json.dumps(schema, ensure_ascii=False).replace("</", "<\\/"),
         hreflang="\n".join([f'<link rel="alternate" hreflang="{l}" href="{URL}{p}" />' for l, p in alternates.items()]
                            + [f'<link rel="alternate" hreflang="x-default" href="{URL}{alternates["en"]}" />']),
@@ -256,6 +267,7 @@ def build_home(lang, t, tpl, block=""):
     canonical = URL + home_path(lang)
     v.update(
         url=URL, canonical=canonical, home=home_path(lang), ios_url=SITE["ios_url"], banner_data=BANNER_DATA,
+        social_links=social_links(),
         # languages without their own captures yet fall back to the en screens
         screens=f"/assets/img/screens/{lang}" if lang != "en" and (ROOT / f"assets/img/screens/{lang}").is_dir() else "/assets/img/screens",
         lang_code=lang.upper(), guides_block=block, ridges=ridges("night-ridges"), ridges_day=ridges("day-ridges"),
@@ -272,9 +284,9 @@ def build_home(lang, t, tpl, block=""):
     )
     schema = [
         {"@context": "https://schema.org", "@type": "MobileApplication", "name": "SnowStreak",
-         "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "url": canonical,
+         "operatingSystem": "iOS, Android", "applicationCategory": "HealthApplication", "url": canonical,
          "description": t["description"], "image": f"{URL}/assets/img/icon-192.png",
-         "installUrl": SITE["ios_url"], "inLanguage": lang,
+         "installUrl": [SITE["ios_url"], SITE["play_url"]] if SITE["play_live"] else SITE["ios_url"], "inLanguage": lang,
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "publisher": {"@type": "Organization", "name": "Mendi Tekstilwaren"}},
         {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
@@ -339,11 +351,13 @@ def main():
     for slug, (title, desc) in pages.items():
         body = fill((ROOT / f"templates/pages/{slug}.html").read_text(), SITE, slug)
         write(f"{slug}/index.html", fill(page_tpl, {"title": title, "description": desc, "canonical": f"{URL}/{slug}/",
+                                                     "social_links": social_links(),
                                                      "ios_url": SITE["ios_url"], "url": URL, "body": body}, slug))
         urls[f"{URL}/{slug}/"] = None
 
     write("404.html", fill(page_tpl, {"title": "Page not found", "description": "This page does not exist.",
                                       "canonical": URL + "/", "ios_url": SITE["ios_url"], "url": URL,
+                                      "social_links": social_links(),
                                       "body": '<h1>Off piste.</h1><p>This page does not exist. <a href="/">Back to the start</a>.</p>'}, "404"))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{u}</loc>" + (f"<lastmod>{m}</lastmod>" if m else "") + "</url>\n" for u, m in urls.items())
