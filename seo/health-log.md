@@ -21,3 +21,9 @@
 
 ## 2026-12-16 (MEN-1798)
 - GSC: access OK — sc-domain:getsnowstreak.app, siteRestrictedUser for agent-ops-ga SA (verified 2026-12-16 from main Mac, MEN-1729 plan).
+
+## 2026-12-19 (MEN-4416)
+- Crawl, 345 URLs: FATAL 0, REVENUE 1, FLUFF 0 (was 335 / 0 / 1 / 0 on 2026-12-12). Only hit: THIN `/impressum/` (89 words), legal page, left as is. No duplicate titles/descriptions, no regressions.
+- GSC: access OK, 0 rows for 2026-11-19..2026-12-16 (worker copy `dispatcher/state/gsc/getsnowstreak.app.json`). No page-2 or low-CTR work possible.
+- Fixed: nothing.
+- Left: (1) confirm sitemap submitted in Search Console (not checked, no gcloud on worker); (2) Bing Webmaster (owner); (3) open guide topics in `content/PLAN.md`; (4) guides only en/de/fr/it/es.
