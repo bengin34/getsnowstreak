@@ -22,10 +22,11 @@ assert.equal(slalomPath(2), 'M50,0 C82,125 82,375 50,500 C18,625 18,875 50,1000'
   assert.deepEqual(r.landings, [{ t: 400, x: 300, y: 0 }]);
 }
 // MEN-1527: every App Store link and Smart App Banner on the built pages carries the site campaign
+// (go/ = social smart links with their own campaign, generated and tested in agent-ops bin/go-pages)
 {
   const root = new URL('../', import.meta.url);
   let links = 0;
-  for (const file of readdirSync(root, { recursive: true }).filter((f) => f.endsWith('.html') && !/^(templates|scripts|graphify-out)\//.test(f))) {
+  for (const file of readdirSync(root, { recursive: true }).filter((f) => f.endsWith('.html') && !/^(templates|scripts|graphify-out|go)\//.test(f))) {
     const page = readFileSync(new URL(file, root), 'utf8');
     for (const [url] of page.matchAll(/https:\/\/apps\.apple\.com\/[^"<> ]*/g)) {
       assert.match(url, /[?&]ct=web-site(&|$)/, `${file}: ${url}`);
