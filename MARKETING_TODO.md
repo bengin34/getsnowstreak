@@ -4,7 +4,7 @@
 - [x] Domain getsnowstreak.app set in `site.json` (2026-11-02).
 - [x] Repo bengin34/getsnowstreak, Pages on main / root, custom domain set (2026-11-02).
 - [x] Porkbun DNS → GitHub Pages, cert issued, HTTPS enforced (2026-11-02).
-- [ ] Decide support email (currently support@qrodesk.com, the app's address in `APPS/snowstreak/src/content/links.ts`).
+- [x] Support email: support@getsnowstreak.app (Engin 2026-12-19; matches `APPS/snowstreak/src/content/links.ts`).
 - [x] Impressum `/impressum/` (§5 DDG), linked in every footer (2026-12-03).
 - [ ] After launch: point App Store Connect privacy/support URLs and the app's `PRIVACY_URL` to the new domain (currently qrodesk.com).
 - [x] Google Play listing live → `play_live: true`, rebuild (2026-12-17).
