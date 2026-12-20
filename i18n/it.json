@@ -96,7 +96,7 @@
     "Card riepilogo di stagione",
     "Esportazione CSV"
   ],
-  "premium_note": "Abbonamento annuale con 7 giorni di prova gratuita, oppure acquisto unico a vita. Il prezzo per il tuo paese è mostrato nell'app prima dell'acquisto.",
+  "premium_note": "Abbonamento annuale oppure acquisto unico a vita. Il prezzo per il tuo paese è mostrato nell'app prima dell'acquisto.",
   "faq_h2": "Domande",
   "faq": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "q": "Quanto costa Premium?",
-      "a": "C'è un abbonamento annuale con 7 giorni di prova gratuita e un acquisto unico a vita. I prezzi variano per paese e sono mostrati nell'app prima dell'acquisto. Puoi disdire l'abbonamento annuale quando vuoi nelle impostazioni dell'App Store."
+      "a": "C'è un abbonamento annuale e un acquisto unico a vita. I prezzi variano per paese e sono mostrati nell'app prima dell'acquisto. Puoi disdire l'abbonamento annuale quando vuoi nelle impostazioni dell'App Store."
     },
     {
       "q": "SnowStreak è disponibile per Android?",

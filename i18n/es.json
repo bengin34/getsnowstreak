@@ -96,7 +96,7 @@
     "Tarjeta resumen de temporada",
     "Exportar CSV"
   ],
-  "premium_note": "Plan anual con 7 días de prueba gratis o compra única de por vida. El precio para tu país aparece en la app antes de comprar.",
+  "premium_note": "Plan anual o compra única de por vida. El precio para tu país aparece en la app antes de comprar.",
   "faq_h2": "Preguntas",
   "faq": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "q": "¿Cuánto cuesta Premium?",
-      "a": "Hay un plan anual con 7 días de prueba gratis y una compra única de por vida. Los precios varían según el país y aparecen en la app antes de comprar. Puedes cancelar el plan anual cuando quieras en los ajustes del App Store."
+      "a": "Hay un plan anual y una compra única de por vida. Los precios varían según el país y aparecen en la app antes de comprar. Puedes cancelar el plan anual cuando quieras en los ajustes del App Store."
     },
     {
       "q": "¿SnowStreak está disponible para Android?",

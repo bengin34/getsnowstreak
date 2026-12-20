@@ -96,7 +96,7 @@
     "Seizoensoverzicht",
     "CSV-export"
   ],
-  "premium_note": "Jaarabonnement met 7 dagen gratis proefperiode, of eenmalig levenslang kopen. De prijs voor jouw land zie je in de app voordat je koopt.",
+  "premium_note": "Jaarabonnement of eenmalig levenslang kopen. De prijs voor jouw land zie je in de app voordat je koopt.",
   "faq_h2": "Veelgestelde vragen",
   "faq": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "q": "Wat kost Premium?",
-      "a": "Er is een jaarabonnement met 7 dagen gratis proefperiode en een eenmalige levenslange aankoop. Prijzen verschillen per land en zie je in de app voordat je koopt. Het jaarabonnement kun je altijd opzeggen in je App Store-instellingen."
+      "a": "Er is een jaarabonnement en een eenmalige levenslange aankoop. Prijzen verschillen per land en zie je in de app voordat je koopt. Het jaarabonnement kun je altijd opzeggen in je App Store-instellingen."
     },
     {
       "q": "Is SnowStreak beschikbaar voor Android?",

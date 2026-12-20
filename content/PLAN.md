@@ -31,7 +31,7 @@ Writer rules: `content/README.md`. Every guide links to the hub and at least 2 o
 - Intervals: beginner weeks 1-2 30 s work/30 s rest x3 rounds, 3-4 35/25 x3, 5-6 40/20 x4; advanced 40/20 x3, 45/15 x3, 50/10 x4.
 - Weekly streak: 3 sessions in a week keeps it alive. Countdown to the first ski day.
 - Season: one-tap ski day log (date, resort, conditions, rating, note), cost per ski day, break-even day vs day tickets, season recap card, CSV export.
-- Free: week 1 + first 5 ski days. Premium: weeks 2-6, unlimited ski days, cost per day, break-even, recap, CSV. Yearly with 7-day free trial or lifetime. Never state prices.
+- Free: week 1 + first 5 ski days. Premium: weeks 2-6, unlimited ski days, cost per day, break-even, recap, CSV. Yearly or lifetime, no free trial. Never state prices.
 
 ## Status
 

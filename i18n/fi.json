@@ -97,7 +97,7 @@
     "Kauden koostekortti",
     "CSV-vienti"
   ],
-  "premium_note": "Vuositilaus, jossa 7 päivän ilmainen kokeilu, tai kertaosto, joka on voimassa ikuisesti. Maasi hinta näkyy sovelluksessa ennen ostoa.",
+  "premium_note": "Vuositilaus tai kertaosto, joka on voimassa ikuisesti. Maasi hinta näkyy sovelluksessa ennen ostoa.",
   "faq_h2": "Kysymykset",
   "faq": [
     {
@@ -118,7 +118,7 @@
     },
     {
       "q": "Mitä Premium maksaa?",
-      "a": "Tarjolla on vuositilaus, jossa on 7 päivän ilmainen kokeilu, sekä ikuinen kertaosto. Hinnat vaihtelevat maittain ja näkyvät sovelluksessa ennen ostoa. Voit perua vuositilauksen milloin vain App Storen asetuksissa."
+      "a": "Tarjolla on vuositilaus sekä ikuinen kertaosto. Hinnat vaihtelevat maittain ja näkyvät sovelluksessa ennen ostoa. Voit perua vuositilauksen milloin vain App Storen asetuksissa."
     },
     {
       "q": "Onko SnowStreak saatavilla Androidille?",

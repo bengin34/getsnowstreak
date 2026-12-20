@@ -96,7 +96,7 @@
     "Season recap card",
     "CSV export"
   ],
-  "premium_note": "Yearly plan with a 7-day free trial, or a one-time lifetime purchase. The price for your country is shown in the app before you buy.",
+  "premium_note": "Yearly plan or a one-time lifetime purchase. The price for your country is shown in the app before you buy.",
   "faq_h2": "Questions",
   "faq": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "q": "What does Premium cost?",
-      "a": "There is a yearly plan with a 7-day free trial and a one-time lifetime purchase. Prices differ by country and are shown in the app before you buy. You can cancel the yearly plan any time in your App Store settings."
+      "a": "There is a yearly plan and a one-time lifetime purchase. Prices differ by country and are shown in the app before you buy. You can cancel the yearly plan any time in your App Store settings."
     },
     {
       "q": "Can I get SnowStreak on Android?",
