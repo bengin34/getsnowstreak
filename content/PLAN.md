@@ -119,6 +119,7 @@ Backlog was empty; topics picked for informational intent with no existing guide
 | id | en | de | fr | it | es |
 |---|---|---|---|---|---|
 | round-6: avalanche-danger-scale, ski-goggle-lens-guide | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 |
-| round-6: other 9 | open | open | open | open | open |
+| round-6: ski-boot-fit, ski-size-chart | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 |
+| round-6: other 7 | open | open | open | open | open |
 
 avalanche.org returns 403 to scripted fetches; use avalanches.org + slf.ch.
