@@ -97,7 +97,7 @@
     "Sesongoppsummering på ett kort",
     "CSV-eksport"
   ],
-  "premium_note": "Årsabonnement med 7 dagers gratis prøveperiode, eller et engangskjøp for livstid. Prisen i ditt land vises i appen før du kjøper.",
+  "premium_note": "Årsabonnement eller et engangskjøp for livstid. Prisen i ditt land vises i appen før du kjøper.",
   "faq_h2": "Spørsmål",
   "faq": [
     {
@@ -118,7 +118,7 @@
     },
     {
       "q": "Hva koster Premium?",
-      "a": "Det finnes et årsabonnement med 7 dagers gratis prøveperiode og et engangskjøp for livstid. Prisene varierer fra land til land og vises i appen før du kjøper. Du kan si opp årsabonnementet når du vil i innstillingene for App Store."
+      "a": "Det finnes et årsabonnement og et engangskjøp for livstid. Prisene varierer fra land til land og vises i appen før du kjøper. Du kan si opp årsabonnementet når du vil i innstillingene for App Store."
     },
     {
       "q": "Er SnowStreak tilgjengelig for Android?",

@@ -96,7 +96,7 @@
     "Sammanfattningskort för säsongen",
     "CSV-export"
   ],
-  "premium_note": "Årsplan med 7 dagars gratis provperiod, eller ett engångsköp för livstid. Priset för ditt land visas i appen innan du köper.",
+  "premium_note": "Årsplan eller ett engångsköp för livstid. Priset för ditt land visas i appen innan du köper.",
   "faq_h2": "Vanliga frågor",
   "faq": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "q": "Vad kostar Premium?",
-      "a": "Det finns en årsplan med 7 dagars gratis provperiod och ett engångsköp för livstid. Priserna skiljer sig mellan länder och visas i appen innan du köper. Du kan säga upp årsplanen när du vill i inställningarna för App Store."
+      "a": "Det finns en årsplan och ett engångsköp för livstid. Priserna skiljer sig mellan länder och visas i appen innan du köper. Du kan säga upp årsplanen när du vill i inställningarna för App Store."
     },
     {
       "q": "Finns SnowStreak för Android?",

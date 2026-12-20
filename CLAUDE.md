@@ -21,7 +21,7 @@ Static marketing site for the SnowStreak iOS app (`APPS/snowstreak`). Plain HTML
 - A language without `assets/img/screens/<lang>/` uses the en screens (tr today).
 - Palette and fonts mirror the app (`APPS/snowstreak/src/theme/index.ts`, Barlow Condensed + Manrope). Fonts are self-hosted (no Google Fonts: GDPR).
 - Screens in `assets/img/screens/` come from `APPS/snowstreak/assets/app-store/source/en-US` (raw simulator captures), converted with `cwebp -resize 390|780`.
-- Claims must match the app: free tier = week 1 + 5 ski days (`src/engine/freeTier.ts`), yearly with 7-day trial or lifetime. No prices on the site.
+- Claims must match the app: free tier = week 1 + 5 ski days (`src/engine/freeTier.ts`), yearly or lifetime, no free trial. No prices on the site.
 - No cookies, analytics or third-party requests. Adding any means updating `privacy/`.
 - Unrelated to qrodesk.com. Do not copy from it.
 - Marketing skills per agent-ops AGENTS.md: `ecc:seo` always; copy changes `ecc:article-writing` + `ecc:brand-voice`.

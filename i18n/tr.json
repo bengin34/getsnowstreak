@@ -96,7 +96,7 @@
     "Sezon özeti kartı",
     "CSV dışa aktarma"
   ],
-  "premium_note": "7 gün ücretsiz denemeli yıllık plan ya da tek seferlik ömür boyu satın alma. Ülkene göre fiyat, satın almadan önce uygulamada gösterilir.",
+  "premium_note": "Yıllık plan ya da tek seferlik ömür boyu satın alma. Ülkene göre fiyat, satın almadan önce uygulamada gösterilir.",
   "faq_h2": "Sorular",
   "faq": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "q": "Premium ne kadar?",
-      "a": "7 gün ücretsiz denemeli bir yıllık plan ve tek seferlik ömür boyu satın alma var. Fiyatlar ülkeye göre değişir ve satın almadan önce uygulamada gösterilir. Yıllık planı App Store ayarlarından istediğin zaman iptal edebilirsin."
+      "a": "Bir yıllık plan ve tek seferlik ömür boyu satın alma var. Fiyatlar ülkeye göre değişir ve satın almadan önce uygulamada gösterilir. Yıllık planı App Store ayarlarından istediğin zaman iptal edebilirsin."
     },
     {
       "q": "SnowStreak Android’da kullanılabilir mi?",

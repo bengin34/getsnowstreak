@@ -96,7 +96,7 @@
     "Saisonkarte",
     "CSV-Export"
   ],
-  "premium_note": "Jahresabo mit 7 Tagen gratis oder einmaliger Lifetime-Kauf. Der Preis für dein Land wird in der App vor dem Kauf angezeigt.",
+  "premium_note": "Jahresabo oder einmaliger Lifetime-Kauf. Der Preis für dein Land wird in der App vor dem Kauf angezeigt.",
   "faq_h2": "Fragen",
   "faq": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "q": "Was kostet Premium?",
-      "a": "Es gibt ein Jahresabo mit 7 Tagen gratis und einen einmaligen Lifetime-Kauf. Die Preise unterscheiden sich je nach Land und werden vor dem Kauf in der App angezeigt. Das Jahresabo kannst du jederzeit in deinen App-Store-Einstellungen kündigen."
+      "a": "Es gibt ein Jahresabo und einen einmaligen Lifetime-Kauf. Die Preise unterscheiden sich je nach Land und werden vor dem Kauf in der App angezeigt. Das Jahresabo kannst du jederzeit in deinen App-Store-Einstellungen kündigen."
     },
     {
       "q": "Gibt es SnowStreak für Android?",

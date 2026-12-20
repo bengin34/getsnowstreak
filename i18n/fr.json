@@ -96,7 +96,7 @@
     "Carte bilan de saison",
     "Export CSV"
   ],
-  "premium_note": "Abonnement annuel avec 7 jours d'essai gratuit, ou achat unique à vie. Le prix pour ton pays s'affiche dans l'appli avant l'achat.",
+  "premium_note": "Abonnement annuel ou achat unique à vie. Le prix pour ton pays s'affiche dans l'appli avant l'achat.",
   "faq_h2": "Questions",
   "faq": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "q": "Combien coûte Premium ?",
-      "a": "Il existe un abonnement annuel avec 7 jours d'essai gratuit et un achat unique à vie. Les prix varient selon le pays et s'affichent dans l'appli avant l'achat. Tu peux résilier l'abonnement annuel à tout moment dans les réglages de l'App Store."
+      "a": "Il existe un abonnement annuel et un achat unique à vie. Les prix varient selon le pays et s'affichent dans l'appli avant l'achat. Tu peux résilier l'abonnement annuel à tout moment dans les réglages de l'App Store."
     },
     {
       "q": "SnowStreak est-il disponible sur Android ?",
