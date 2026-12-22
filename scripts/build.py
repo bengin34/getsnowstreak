@@ -287,6 +287,7 @@ def build_home(lang, t, tpl, block=""):
          "operatingSystem": "iOS, Android", "applicationCategory": "HealthApplication", "url": canonical,
          "description": t["description"], "image": f"{URL}/assets/img/icon-192.png",
          "installUrl": [SITE["ios_url"], SITE["play_url"]] if SITE["play_live"] else SITE["ios_url"], "inLanguage": lang,
+         "sameAs": [u for u in SITE["social_links"].values() if "/share/" not in u],
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "publisher": {"@type": "Organization", "name": "Mendi Tekstilwaren"}},
         {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
