@@ -344,7 +344,7 @@ def main():
                 urls[URL + path] = mod
 
     pages = {
-        "privacy": ("Privacy policy", "How SnowStreak handles your data: no account, no analytics, no location tracking. Everything stays on your device."),
+        "privacy": ("Privacy policy", "How SnowStreak handles your data: no account, no ads, no location tracking. Your training and ski days stay on your device."),
         "support": ("Support", "Get help with SnowStreak: contact, restoring purchases, cancelling the yearly plan, refunds and moving to a new phone."),
         "impressum": ("Impressum", "Impressum (legal notice) for SnowStreak: publisher, address and contact details under § 5 DDG."),
     }
