@@ -346,6 +346,7 @@ def main():
     pages = {
         "privacy": ("Privacy policy", "How SnowStreak handles your data: no account, no ads, no location tracking. Your training and ski days stay on your device."),
         "support": ("Support", "Get help with SnowStreak: contact, restoring purchases, cancelling the yearly plan, refunds and moving to a new phone."),
+        "terms": ("Terms of use", "SnowStreak terms of use: what is free, the yearly Season Pass and Lifetime purchase, renewal and cancellation, and training safety."),
         "impressum": ("Impressum", "Impressum (legal notice) for SnowStreak: publisher, address and contact details under § 5 DDG."),
     }
     for slug, (title, desc) in pages.items():

@@ -49,3 +49,4 @@
 | 2026-12-13 | Guides round 6 (MEN-1745): 2 topics x 5 langs | ecc:seo, ecc:article-writing, ecc:brand-voice | `--check` 0 warnings, build 345 pages, selftest ok |
 | 2026-12-17 | Google Play CTA + four social profiles in every locale/footer; Android FAQ updated | ecc:seo, ecc:marketing-campaign, impeccable | 345 pages rebuilt |
 | 2026-12-20 | Guides (MEN-4438): ski boot fit, ski size chart x 5 langs | ecc:seo, ecc:article-writing, ecc:brand-voice | `--check` 0 warnings, build + selftest pass; no volume data, no native review |
+| 2026-12-22 | `/terms/` page moved here from qrodesk.com, Android lines in support (MEN-4482) | ecc:seo | build 356 pages, selftest ok |
