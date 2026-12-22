@@ -11,6 +11,10 @@ Static marketing site for the SnowStreak iOS app (`APPS/snowstreak`). Plain HTML
 - `node scripts/selftest.mjs` checks countdown + pass break-even math in `assets/js/site.js`.
 - OG image: serve root (`python3 -m http.server`), screenshot `scripts/og.html` at 1200x630 into `assets/img/og.png`.
 
+## IndexNow
+
+`.github/workflows/indexnow.yml` tells Bing / Yandex / Naver which pages changed after each push to main. By hand: `scripts/indexnow.sh --all`. The key file at the root is public by design.
+
 ## Domain
 
 `site.json.url` is `https://getsnowstreak.app`. To change domain: edit it, rebuild, push. Every canonical, hreflang, sitemap and CNAME follows.
