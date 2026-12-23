@@ -19,7 +19,7 @@
 <link rel="alternate" hreflang="fi" href="https://getsnowstreak.app/fi/" />
 <link rel="alternate" hreflang="tr" href="https://getsnowstreak.app/tr/" />
 <link rel="alternate" hreflang="x-default" href="https://getsnowstreak.app/" />
-<meta name="theme-color" content="#070c17" />
+<meta name="theme-color" content="#1150b8" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="SnowStreak" />
 <meta property="og:locale" content="sv_SE" />
@@ -32,18 +32,19 @@
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 <link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="/assets/img/screens/sv/streak-780.webp" as="image" fetchpriority="high" />
+<link rel="preload" href="/assets/img/run-1920.webp" as="image" fetchpriority="high" media="(min-width: 701px)" />
+<link rel="preload" href="/assets/img/run-tall.webp" as="image" fetchpriority="high" media="(max-width: 700px)" />
 <link rel="stylesheet" href="/assets/css/site.css" />
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SnowStreak", "operatingSystem": "iOS, Android", "applicationCategory": "HealthApplication", "url": "https://getsnowstreak.app/sv/", "description": "Sex veckor med korta pass för skidträning utan redskap före säsongen, sedan en logg för varje skiddag och vad säsongskortet kostar per dag.", "image": "https://getsnowstreak.app/assets/img/icon-192.png", "installUrl": ["https://apps.apple.com/app/id6821138329?pt=128310148&ct=web-site&mt=8", "https://play.google.com/store/apps/details?id=com.dilaradev.snowstreak&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site"], "inLanguage": "sv", "sameAs": ["https://www.youtube.com/@snowstreak", "https://www.instagram.com/snowstreak.app/", "https://www.tiktok.com/@snowstreak6"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Mendi Tekstilwaren"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "sv", "mainEntity": [{"@type": "Question", "name": "Behöver jag gym eller utrustning?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. Varje pass använder bara kroppsvikten. Du behöver lite golvyta och en vägg till väggsittningen."}}, {"@type": "Question", "name": "Fungerar den för snowboardåkare?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Passen tränar benstyrka, knästabilitet och uthållighet, som du behöver lika mycket på bräda som på skidor, och loggen räknar en dag på brädan som vilken dag som helst."}}, {"@type": "Question", "name": "Spårar SnowStreak mina åk med GPS?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. Du loggar varje dag själv med ett tryck. Det finns ingen platsåtkomst i bakgrunden och appen fungerar helt offline."}}, {"@type": "Question", "name": "Det är mindre än sex veckor till min första skiddag. Är det för sent?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. Börja den här veckan. Nedräkningen på startskärmen visar hur mycket tid du har, och varje veckas benträning hjälper dag ett."}}, {"@type": "Question", "name": "Vad kostar Premium?", "acceptedAnswer": {"@type": "Answer", "text": "Det finns en årsplan och ett engångsköp för livstid. Priserna skiljer sig mellan länder och visas i appen innan du köper. Du kan säga upp årsplanen när du vill i inställningarna för App Store."}}, {"@type": "Question", "name": "Finns SnowStreak för Android?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. SnowStreak finns på Google Play."}}]}]</script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Hoppa till innehållet</a>
 
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="/sv/"><img src="/assets/img/icon-192.webp" width="32" height="32" alt="" /> SnowStreak</a>
     <nav class="top-nav" aria-label="Primary">
-      <a href="#before">Försäsong</a>
+      <a href="#course">Försäsong</a>
       <a href="#season">Säsongslogg</a>
       <a href="#pricing">Priser</a>
       <a href="#faq">FAQ</a>
@@ -57,117 +58,113 @@
 </header>
 
 <main id="main">
-  <section class="hero night">
-    <canvas class="snow" aria-hidden="true"></canvas>
-    <div class="wrap hero-grid">
+  <section class="hero">
+    <video class="hero-film" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-wide="/assets/video/run.mp4" data-tall="/assets/video/run-tall.mp4"></video>
+    <div class="wrap hero-in">
+      <h1 style="--one:7.91;--two:4.66">Redo för <em>första liften.</em></h1>
       <div class="hero-copy">
-        <p class="kicker">Skidfys och säsongslogg</p>
-        <h1>Redo för <em>första liften.</em></h1>
         <p class="lede">Varje säsong börjar likadant: tre åk och benen är slut. SnowStreak ger dig sex veckor med korta pass med kroppsvikten före första skiddagen och loggar sedan varje dag du åker.</p>
         <div class="stores"><a class="store" href="https://apps.apple.com/app/id6821138329?pt=128310148&ct=web-site&mt=8" rel="noopener"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span>Hämta i App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.dilaradev.snowstreak&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener"><span>Hämta på Google Play</span></a></div>
         <p class="note">Gratis att börja. Inget konto. Fungerar offline.</p>
+      </div>
+      <img class="shot" src="/assets/img/screens/sv/streak-390.webp" srcset="/assets/img/screens/sv/streak-390.webp 390w, /assets/img/screens/sv/streak-780.webp 780w" sizes="300px" width="390" height="848" fetchpriority="low" alt="SnowStreaks startskärm: 38 dagar till din första åkning, 14 av 18 pass klara, 4 veckors svit och nästa pass, Explosivitet och uthållighet, 22 minuter." />
+    </div>
+  </section>
 
-        <form class="count" id="count" onsubmit="return false">
+  <section class="course" id="course">
+    <div class="wrap course-in">
+      <div class="course-side">
+        <h2>18 pass. 18 portar.</h2>
+        <p class="lede">Välj din första skiddag så får varje pass ett föreslaget datum på väg ner.</p>
+        <form class="count" id="count">
           <label for="first-day">Din första skiddag</label>
-          <div class="count-row">
-            <input type="date" id="first-day" />
-            <output for="first-day" class="count-num"><b id="count-days">–</b> <span>dagar till första åket</span></output>
-          </div>
+          <input type="date" id="first-day" />
+          <output for="first-day" class="count-num"><b id="count-days">–</b> <span>dagar till första åket</span></output>
           <p class="count-msg" id="count-msg" aria-live="polite"></p>
         </form>
+        <fieldset class="rides">
+          <legend>Skidor eller snowboard?</legend>
+          <label><input type="radio" name="ride" value="ski" checked /><span>Skidor</span></label>
+          <label><input type="radio" name="ride" value="board" /><span>Snowboard</span></label>
+        </fieldset>
       </div>
-      <div class="hero-phone">
-        <div class="halo" aria-hidden="true"></div>
-        <div class="phone">
-          <img src="/assets/img/screens/sv/streak-780.webp" srcset="/assets/img/screens/sv/streak-390.webp 390w, /assets/img/screens/sv/streak-780.webp 780w" sizes="(max-width: 900px) 70vw, 340px" width="390" height="848" fetchpriority="high" alt="SnowStreaks startskärm: 38 dagar till din första åkning, 14 av 18 pass klara, 4 veckors svit och nästa pass, Explosivitet och uthållighet, 22 minuter." />
-        </div>
-      </div>
-    </div>
-    <svg class="ridges night-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
-  </section>
-
-  <section class="before night-deep" id="before">
-    <div class="wrap split">
-      <div>
-        <p class="kicker">Före säsongen</p>
-        <h2>Sex veckor. Tre pass i veckan. Inget gym.</h2>
-        <p class="lede">Tre pass som roterar bygger benstyrkan, knästabiliteten och uthålligheten du behöver för en hel eftermiddag i pisten.</p>
-        <ol class="points">
-          <li><b>17 till 22 minuter</b><span>Kort nog att hinna före jobbet. Passen blir lite längre för varje vecka.</span></li>
-          <li><b>En guidad spelare</b><span>Timer för arbete och vila, en demo och ett tips per övning. Knäböjshopp, skridskohopp, väggsittning.</span></li>
-          <li><b>Nybörjare eller avancerad</b><span>Varje pass finns i båda versionerna. Byt när du vill.</span></li>
-          <li><b>En svit som räknar veckor</b><span>Tre pass i veckan håller den vid liv, så en vilodag bryter den aldrig.</span></li>
-        </ol>
-      </div>
-      <div class="duo">
-        <div class="phone"><img src="/assets/img/screens/sv/program-390.webp" srcset="/assets/img/screens/sv/program-390.webp 390w, /assets/img/screens/sv/program-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="6-veckorsprogrammet: vecka 5 och 6 med pass A Benstyrka, pass B Balans och knän och pass C Explosivitet och uthållighet, 17 till 22 minuter." /></div>
-        <div class="phone"><img src="/assets/img/screens/sv/session-390.webp" srcset="/assets/img/screens/sv/session-390.webp 390w, /assets/img/screens/sv/session-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Träningsskärm: Knäböjshopp med demo, timer på 47 sekunder, varv 1 av 4, därefter Skridskohopp." /></div>
+      <div class="slope" id="slope">
+        <ol class="gates"><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 1</b><span>Benstyrka</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 1</b><span>Balans och knän</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 1</b><span>Explosivitet och uthållighet</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 2</b><span>Benstyrka</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 2</b><span>Balans och knän</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 2</b><span>Explosivitet och uthållighet</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 3</b><span>Benstyrka</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 3</b><span>Balans och knän</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 3</b><span>Explosivitet och uthållighet</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 4</b><span>Benstyrka</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 4</b><span>Balans och knän</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 4</b><span>Explosivitet och uthållighet</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 5</b><span>Benstyrka</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 5</b><span>Balans och knän</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 5</b><span>Explosivitet och uthållighet</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 6</b><span>Benstyrka</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 6</b><span>Balans och knän</span><time></time></div></li><li class="gate"><i aria-hidden="true"></i><div><b>Vecka 6</b><span>Explosivitet och uthållighet</span><time></time></div></li></ol>
       </div>
     </div>
   </section>
 
-  <section class="flip" aria-labelledby="flip-h">
-    <div class="wrap flip-copy">
-      <p class="kicker">Säsongsstart</p>
-      <h2 id="flip-h">Dag ett byter appen sida.</h2>
+  <section class="player">
+    <div class="wrap player-in">
+      <div class="player-copy">
+        <h2>17 till 22 minuter</h2>
+        <p class="lede">Kort nog att hinna före jobbet. Passen blir lite längre för varje vecka.</p>
+        <p>Sex veckor. Tre pass i veckan. Inget gym. Tre pass som roterar bygger benstyrkan, knästabiliteten och uthålligheten du behöver för en hel eftermiddag i pisten.</p>
+      </div>
+      <img class="shot" src="/assets/img/screens/sv/program-390.webp" srcset="/assets/img/screens/sv/program-390.webp 390w, /assets/img/screens/sv/program-780.webp 780w" sizes="(max-width: 900px) 60vw, 300px" width="390" height="848" loading="lazy" alt="6-veckorsprogrammet: vecka 5 och 6 med pass A Benstyrka, pass B Balans och knän och pass C Explosivitet och uthållighet, 17 till 22 minuter." />
+      <img class="shot" src="/assets/img/screens/sv/session-390.webp" srcset="/assets/img/screens/sv/session-390.webp 390w, /assets/img/screens/sv/session-780.webp 780w" sizes="(max-width: 900px) 60vw, 300px" width="390" height="848" loading="lazy" alt="Träningsskärm: Knäböjshopp med demo, timer på 47 sekunder, varv 1 av 4, därefter Skridskohopp." />
+      <dl class="facts">
+        <div><dt>En guidad spelare</dt><dd>Timer för arbete och vila, en demo och ett tips per övning. Knäböjshopp, skridskohopp, väggsittning.</dd></div>
+        <div><dt>Nybörjare eller avancerad</dt><dd>Varje pass finns i båda versionerna. Byt när du vill.</dd></div>
+        <div><dt>En svit som räknar veckor</dt><dd>Tre pass i veckan håller den vid liv, så en vilodag bryter den aldrig.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="flip">
+    <picture class="flip-photo"><source media="(max-width: 700px)" srcset="/assets/img/hut-tall.webp" /><img src="/assets/img/hut-1920.webp" width="1920" height="880" loading="lazy" alt="" /></picture>
+    <div class="wrap flip-in">
+      <h2>Dag ett byter appen sida.</h2>
       <p class="lede">Träningen lämnar plats åt säsongsloggen. Samma app, inget att ställa in.</p>
     </div>
-    <div class="sun" aria-hidden="true"></div>
-    <svg class="ridges day-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
   </section>
 
-  <section class="season day" id="season">
-    <div class="wrap split rev">
-      <div class="duo">
-        <div class="phone"><img src="/assets/img/screens/sv/plan-390.webp" srcset="/assets/img/screens/sv/plan-390.webp 390w, /assets/img/screens/sv/plan-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Säsongsskärm: 14 skiddagar, 18 € per skiddag, kortet är betalt, 255 € sparat jämfört med dagskort." /></div>
-        <div class="phone"><img src="/assets/img/screens/sv/log-390.webp" srcset="/assets/img/screens/sv/log-390.webp 390w, /assets/img/screens/sv/log-780.webp 780w" sizes="(max-width: 900px) 44vw, 270px" width="390" height="848" loading="lazy" alt="Lista över senaste skiddagarna: Val d&#x27;Isère, Méribel, Les Arcs, Tignes och La Plagne med datum, förhållanden och stjärnor." /></div>
-      </div>
-      <div>
-        <p class="kicker">Under säsongen</p>
-        <h2>Logga en skiddag med ett tryck. Se vad ditt säsongskort är värt.</h2>
+  <section class="season" id="season">
+    <div class="wrap season-in">
+      <div class="season-top">
+        <h2>Logga en skiddag med ett tryck.</h2>
         <p class="lede">Datum, skidort, förhållanden, ett betyg och en anteckning om du vill. SnowStreak räknar om vid varje ny dag.</p>
-        <ol class="points">
-          <li><b>Kostnad per skiddag</b><span>Kortets pris delat med dagarna du faktiskt har åkt, uppdaterat efter varje ny dag.</span></li>
-          <li><b>Dagen det går jämnt ut</b><span>Dagen då säsongskortet slår dagskorten, och vad du sparar efter det.</span></li>
-          <li><b>Ett sammanfattningskort</b><span>Dagar, skidorter, bästa dagen och kostnad per dag på ett kort du kan dela.</span></li>
-          <li><b>CSV-export</b><span>Alla dina skiddagar, att spara i ett kalkylark.</span></li>
-        </ol>
       </div>
+      <dl class="facts">
+        <div><dt>Kostnad per skiddag</dt><dd>Kortets pris delat med dagarna du faktiskt har åkt, uppdaterat efter varje ny dag.</dd></div>
+        <div><dt>Dagen det går jämnt ut</dt><dd>Dagen då säsongskortet slår dagskorten, och vad du sparar efter det.</dd></div>
+        <div><dt>Ett sammanfattningskort</dt><dd>Dagar, skidorter, bästa dagen och kostnad per dag på ett kort du kan dela.</dd></div>
+        <div><dt>CSV-export</dt><dd>Alla dina skiddagar, att spara i ett kalkylark.</dd></div>
+      </dl>
+      <div class="season-shots"><img class="shot" src="/assets/img/screens/sv/plan-390.webp" srcset="/assets/img/screens/sv/plan-390.webp 390w, /assets/img/screens/sv/plan-780.webp 780w" sizes="(max-width: 900px) 60vw, 300px" width="390" height="848" loading="lazy" alt="Säsongsskärm: 14 skiddagar, 18 € per skiddag, kortet är betalt, 255 € sparat jämfört med dagskort." /><img class="shot" src="/assets/img/screens/sv/log-390.webp" srcset="/assets/img/screens/sv/log-390.webp 390w, /assets/img/screens/sv/log-780.webp 780w" sizes="(max-width: 900px) 60vw, 300px" width="390" height="848" loading="lazy" alt="Lista över senaste skiddagarna: Val d&#x27;Isère, Méribel, Les Arcs, Tignes och La Plagne med datum, förhållanden och stjärnor." /></div>
     </div>
+  </section>
 
-    <div class="wrap">
-      <form class="calc" id="calc" onsubmit="return false">
-        <h3>Lönar sig ditt säsongskort?</h3>
-        <div class="calc-in">
-          <label>Säsongskort <input type="number" inputmode="decimal" min="0" step="1" id="c-pass" value="6000" /></label>
-          <label>Dagskort <input type="number" inputmode="decimal" min="0" step="1" id="c-ticket" value="600" /></label>
-          <label>Antal skiddagar <input type="number" inputmode="numeric" min="1" max="200" step="1" id="c-days" value="10" /></label>
-        </div>
-        <div class="calc-out" aria-live="polite">
-          <p class="calc-big" id="c-even"></p>
-          <p id="c-line"></p>
-          <div class="track" aria-hidden="true"><i id="c-bar"></i><s id="c-mark"></s></div>
-        </div>
+  <section class="calc-field">
+    <form class="wrap calc" id="calc">
+      <h2>Lönar sig ditt säsongskort?</h2>
+      <div class="calc-in">
+        <label>Säsongskort <input type="number" inputmode="decimal" min="0" step="1" id="c-pass" value="6000" /></label>
+        <label>Dagskort <input type="number" inputmode="decimal" min="0" step="1" id="c-ticket" value="600" /></label>
+        <label>Antal skiddagar <input type="number" inputmode="numeric" min="1" max="200" step="1" id="c-days" value="10" /></label>
+      </div>
+      <div class="calc-out" aria-live="polite">
+        <p class="calc-big" id="c-even"></p>
+        <p id="c-line"></p>
         <p class="calc-note">En grov uträkning. I appen räknar SnowStreak på dina riktiga dagar.</p>
-      </form>
-    </div>
+      </div>
+    </form>
+    <div class="bars" id="c-bars" aria-hidden="true"></div>
   </section>
 
-  <section class="privacy day-alt">
+  <section class="privacy">
     <div class="wrap">
-      <p class="kicker">Privat från grunden</p>
       <h2>Ingen GPS-spårare.</h2>
-      <ul class="trio">
-        <li><b>Inget konto</b><span>Inget att registrera. Öppna och börja.</span></li>
-        <li><b>I din telefon</b><span>Pass, säsongskort och skiddagar stannar på din enhet. Ingen platsåtkomst i bakgrunden.</span></li>
-        <li><b>Fungerar offline</b><span>På berget, där täckningen oftast saknas.</span></li>
-      </ul>
+      <dl class="facts">
+        <div><dt>Inget konto</dt><dd>Inget att registrera. Öppna och börja.</dd></div>
+        <div><dt>I din telefon</dt><dd>Pass, säsongskort och skiddagar stannar på din enhet. Ingen platsåtkomst i bakgrunden.</dd></div>
+        <div><dt>Fungerar offline</dt><dd>På berget, där täckningen oftast saknas.</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="pricing day" id="pricing">
+  <section class="pricing" id="pricing">
     <div class="wrap">
-      <p class="kicker">Priser</p>
       <h2>Börja gratis. Lås upp hela säsongen.</h2>
       <div class="plans">
         <div class="plan"><h3>Gratis</h3><ul><li>Vecka 1 av programmet</li><li>Veckosvit och nedräkning</li><li>Dina 5 första skiddagar</li></ul></div>
@@ -176,17 +173,17 @@
     </div>
   </section>
 
-  <section class="faq day-alt" id="faq">
-    <div class="wrap narrow">
+  <section class="faq" id="faq">
+    <div class="wrap faq-in">
       <h2>Vanliga frågor</h2>
-      <details><summary>Behöver jag gym eller utrustning?</summary><p>Nej. Varje pass använder bara kroppsvikten. Du behöver lite golvyta och en vägg till väggsittningen.</p></details><details><summary>Fungerar den för snowboardåkare?</summary><p>Ja. Passen tränar benstyrka, knästabilitet och uthållighet, som du behöver lika mycket på bräda som på skidor, och loggen räknar en dag på brädan som vilken dag som helst.</p></details><details><summary>Spårar SnowStreak mina åk med GPS?</summary><p>Nej. Du loggar varje dag själv med ett tryck. Det finns ingen platsåtkomst i bakgrunden och appen fungerar helt offline.</p></details><details><summary>Det är mindre än sex veckor till min första skiddag. Är det för sent?</summary><p>Nej. Börja den här veckan. Nedräkningen på startskärmen visar hur mycket tid du har, och varje veckas benträning hjälper dag ett.</p></details><details><summary>Vad kostar Premium?</summary><p>Det finns en årsplan och ett engångsköp för livstid. Priserna skiljer sig mellan länder och visas i appen innan du köper. Du kan säga upp årsplanen när du vill i inställningarna för App Store.</p></details><details><summary>Finns SnowStreak för Android?</summary><p>Ja. SnowStreak finns på Google Play.</p></details>
+      <div><details name="faq"><summary>Behöver jag gym eller utrustning?</summary><p>Nej. Varje pass använder bara kroppsvikten. Du behöver lite golvyta och en vägg till väggsittningen.</p></details><details name="faq"><summary>Fungerar den för snowboardåkare?</summary><p>Ja. Passen tränar benstyrka, knästabilitet och uthållighet, som du behöver lika mycket på bräda som på skidor, och loggen räknar en dag på brädan som vilken dag som helst.</p></details><details name="faq"><summary>Spårar SnowStreak mina åk med GPS?</summary><p>Nej. Du loggar varje dag själv med ett tryck. Det finns ingen platsåtkomst i bakgrunden och appen fungerar helt offline.</p></details><details name="faq"><summary>Det är mindre än sex veckor till min första skiddag. Är det för sent?</summary><p>Nej. Börja den här veckan. Nedräkningen på startskärmen visar hur mycket tid du har, och varje veckas benträning hjälper dag ett.</p></details><details name="faq"><summary>Vad kostar Premium?</summary><p>Det finns en årsplan och ett engångsköp för livstid. Priserna skiljer sig mellan länder och visas i appen innan du köper. Du kan säga upp årsplanen när du vill i inställningarna för App Store.</p></details><details name="faq"><summary>Finns SnowStreak för Android?</summary><p>Ja. SnowStreak finns på Google Play.</p></details></div>
     </div>
   </section>
 
   
 
-  <section class="final night">
-    <svg class="ridges top-ridges" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path class="r-far" d="M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"/><path class="r-cap" d="M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"/><path class="r-near" d="M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"/></svg>
+  <section class="final">
+    <picture class="final-photo"><source media="(max-width: 700px)" srcset="/assets/img/lift-tall.webp" /><img src="/assets/img/lift-1920.webp" width="1920" height="880" loading="lazy" alt="" /></picture>
     <div class="wrap final-in">
       <h2>Säsongen är närmare än du tror.</h2>
       <p class="lede">Om sex veckor kan det vara du som vill ta ett åk till.</p>
@@ -211,11 +208,13 @@
     <ul class="foot-langs" aria-label="Språk"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/sv/" hreflang="sv" lang="sv" aria-current="page">Svenska</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/nb/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/fi/" hreflang="fi" lang="fi">Suomi</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
   </div>
   <p class="wrap fine">Ett träningsverktyg, inte medicinsk rådgivning. Sluta om något gör ont och prata med en läkare först om du kommer tillbaka efter en knäskada.</p>
+  <p class="wrap fine">Film and photos: <a href="https://commons.wikimedia.org/wiki/File:Rogla,_Slovenia_-_Ma%C5%A1in%C5%BEaga_4K_POV.webm" rel="noopener">“Rogla, Slovenia - Mašinžaga 4K POV”</a> by Ride With R, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, trimmed and cropped.</p>
+  <p class="wordmark" aria-hidden="true">SnowStreak</p>
 </footer>
 
-<div class="sticky-cta"><a href="https://apps.apple.com/app/id6821138329?pt=128310148&ct=web-site&mt=8" rel="noopener">Hämta till iPhone</a></div>
+<div class="sticky-cta" id="sticky"><a href="https://apps.apple.com/app/id6821138329?pt=128310148&ct=web-site&mt=8" rel="noopener">Hämta till iPhone</a></div>
 
-<script type="application/json" id="i18n">{"ok": "Börja sexveckorsprogrammet senast <b>{date}<\/b> så är du redo när du kommer fram.", "late": "Mindre än sex veckor kvar. Börja den här veckan så hinner du <b>{weeks} av 6 veckor<\/b> före första liften.", "now": "Det är snart. Några pass är bättre än att komma otränad. Börja i dag.", "past": "Det datumet har passerat. Välj första dagen nästa säsong.", "even": "Säsongskortet har betalat sig <b>dag {n}<\/b>.", "saved": "{days} dagar: <b>{cost}<\/b> per skiddag, {saved} sparat jämfört med dagskort.", "short": "{days} dagar: <b>{cost}<\/b> per skiddag. Dagskort hade varit {extra} billigare. Skiddagar kvar tills det går jämnt ut: {more}.", "bad": "Fyll i ett pris för säsongskortet och för dagskortet.", "ride_h": "Skidor eller snowboard?", "ride_p": "Välj ditt åk och skrolla nedför berget.", "ride_ski": "Skidor", "ride_board": "Snowboard", "ride_skip": "Hoppa över", "lang": "sv", "currency": "SEK"}</script>
+<script type="application/json" id="i18n">{"ok": "Börja sexveckorsprogrammet senast <b>{date}<\/b> så är du redo när du kommer fram.", "late": "Mindre än sex veckor kvar. Börja den här veckan så hinner du <b>{weeks} av 6 veckor<\/b> före första liften.", "now": "Det är snart. Några pass är bättre än att komma otränad. Börja i dag.", "past": "Det datumet har passerat. Välj första dagen nästa säsong.", "even": "Säsongskortet har betalat sig <b>dag {n}<\/b>.", "saved": "{days} dagar: <b>{cost}<\/b> per skiddag, {saved} sparat jämfört med dagskort.", "short": "{days} dagar: <b>{cost}<\/b> per skiddag. Dagskort hade varit {extra} billigare. Skiddagar kvar tills det går jämnt ut: {more}.", "bad": "Fyll i ett pris för säsongskortet och för dagskortet.", "lang": "sv", "currency": "SEK"}</script>
 <script type="module" src="/assets/js/site.js"></script>
 <script src="/go/store-clicks.js" defer></script>
 </body>

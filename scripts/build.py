@@ -28,15 +28,24 @@ NAMES = {"en": "English", "de": "Deutsch", "fr": "Français", "it": "Italiano", 
          "cs": "Čeština", "nb": "Norsk", "fi": "Suomi", "tr": "Türkçe"}
 RAW = {"hero_h1"}  # keys whose value is trusted inline HTML
 
-RIDGE_FAR = "M0 220V120L120 70L210 105L330 28L430 90L520 60L640 118L760 38L880 100L980 55L1100 110L1220 32L1330 85L1440 60V220Z"
-RIDGE_NEAR = "M0 220V160L90 132L200 170L300 108L420 175L560 92L700 165L820 130L960 185L1080 98L1200 160L1320 118L1440 150V220Z"
-CAPS = "M304 44L330 28L356 44L342 41L330 50L318 41Z M738 52L760 38L782 52L770 49L760 57L750 49Z M1196 47L1220 32L1244 47L1231 44L1220 52L1209 44Z M534 106L560 92L586 106L573 104L560 112L547 104Z M1054 113L1080 98L1106 113L1093 110L1080 118L1067 110Z"
+def em(text):
+    """Approximate width in em of Barlow Condensed 700, a little generous."""
+    return sum(.24 if c in " .,'ilıjI" else .31 if c in "frt" else .68 if c in "mwMW" else .43 for c in text)
 
 
-def ridges(cls):
-    return (f'<svg class="ridges {cls}" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">'
-            f'<path class="r-far" d="{RIDGE_FAR}"/><path class="r-cap" d="{CAPS}"/>'
-            f'<path class="r-near" d="{RIDGE_NEAR}"/></svg>')
+def h1_fit(text):
+    """Widths the CSS sizes the headline from: one line on desktop, the best two-line split on phones."""
+    words = text.split(" ")
+    half = min(max(em(" ".join(words[:i])), em(" ".join(words[i:]))) for i in range(1, len(words)))
+    return f"--one:{em(text):.2f};--two:{half:.2f}"
+
+
+def gates(t):
+    """The program as a slalom course: 6 weeks x sessions A, B, C. Dates are filled in by site.js."""
+    return "".join(
+        f'<li class="gate"><i aria-hidden="true"></i><div><b>{html.escape(t["course_week"].replace("{n}", str(week)))}</b>'
+        f'<span>{html.escape(t[key])}</span><time></time></div></li>'
+        for week in range(1, 7) for key in ("session_a", "session_b", "session_c"))
 
 
 def home_path(lang):
@@ -182,14 +191,21 @@ def social_links():
     return f'<span class="social-links">{items}</span>'
 
 
+HOME_GUIDES = ["ski-fitness-plan", "ski-exercises-at-home", "ski-legs-burning", "ski-knee-injury-prevention", "ski-pass-worth-it", "snowboard-workout"]  # shown large on the home page
+
+
 def guides_block(lang, t, guides, ts):
     if not guides:
         return ""
-    cards = "".join(f'<li><a href="{guide_url(g, lang, t)}"><b>{html.escape(g["langs"][lang]["headline"])}</b>'
-                    f'<span>{html.escape(g["langs"][lang]["description"])}</span></a></li>' for g in guides)
-    return (f'<section class="guides-home day-alt" id="guides"><div class="wrap">'
-            f'<p class="kicker">{html.escape(t["home_guides_kicker"])}</p><h2>{html.escape(t["home_guides_h2"])}</h2>'
-            f'<ul class="cards">{cards}</ul></div></section>')
+    link = lambda g: f'<li><a href="{guide_url(g, lang, t)}">{html.escape(g["langs"][lang]["headline"])}</a></li>'
+    top = [g for i in HOME_GUIDES for g in guides if g["id"] == i]
+    rest = [g for g in guides if g not in top]
+    more = (f'<details class="guides-more"><summary>{html.escape(t["guide_more"])} ({len(rest)})</summary>'
+            f'<ul>{"".join(map(link, rest))}</ul></details>') if rest else ""
+    return (f'<section class="guides-home" id="guides"><div class="wrap">'
+            f'<h2>{html.escape(t["home_guides_h2"])}</h2>'
+            f'<ul class="guides-top">{"".join(map(link, top))}</ul>{more}'
+            f'<p><a class="guides-all" href="{guides_dir(lang, t)}">{html.escape(t["guides_h1"])}</a></p></div></section>')
 
 
 def guide_chrome(lang, t, ts, canonical, alternates, title, description, main, schema, og_type, tpl):
@@ -270,15 +286,14 @@ def build_home(lang, t, tpl, block=""):
         social_links=social_links(),
         # languages without their own captures yet fall back to the en screens
         screens=f"/assets/img/screens/{lang}" if lang != "en" and (ROOT / f"assets/img/screens/{lang}").is_dir() else "/assets/img/screens",
-        lang_code=lang.upper(), guides_block=block, ridges=ridges("night-ridges"), ridges_day=ridges("day-ridges"),
-        ridges_top=ridges("top-ridges"), store_buttons=store_buttons(t),
+        lang_code=lang.upper(), guides_block=block, gates=gates(t), h1_fit=h1_fit(re.sub(r"<[^>]+>", "", t["hero_h1"])), store_buttons=store_buttons(t),
         hreflang="\n".join([f'<link rel="alternate" hreflang="{l}" href="{URL}{home_path(l)}" />' for l in LANGS]
                            + [f'<link rel="alternate" hreflang="x-default" href="{URL}/" />']),
         lang_menu="".join(f'<li><a href="{home_path(l)}" hreflang="{l}" lang="{l}"'
                           + (' aria-current="page"' if l == lang else "") + f'>{NAMES[l]}</a></li>' for l in LANGS),
         free_list="".join(f"<li>{html.escape(i)}</li>" for i in t["free_items"]),
         premium_list="".join(f"<li>{html.escape(i)}</li>" for i in t["premium_items"]),
-        faq_html="".join(f'<details><summary>{html.escape(f["q"])}</summary><p>{html.escape(f["a"])}</p></details>'
+        faq_html="".join(f'<details name="faq"><summary>{html.escape(f["q"])}</summary><p>{html.escape(f["a"])}</p></details>'
                          for f in t["faq"]),
         js_json=json.dumps({**t["js"], "lang": lang, "currency": t["currency"]}, ensure_ascii=False).replace("</", "<\\/"),
     )
