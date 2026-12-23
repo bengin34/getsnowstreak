@@ -25,6 +25,8 @@ Static marketing site for the SnowStreak iOS app (`APPS/snowstreak`). Plain HTML
 - Film and photos (`assets/video/`, `assets/img/{run,lift,hut}-*`) are cut from one CC BY 4.0 clip. The footer credit is a licence condition: keep it.
 - Hero headline is one line on desktop, two on phones, sized by `h1_fit` in `build.py`. After changing `hero_h1`, check that language at 390 px.
 
+- `/` sends visitors to their browser language (`LANG_REDIRECT` in `build.py`); a language picked in the menu wins. `/<lang>/`, guides and legal pages never redirect.
+
 ## Rules
 
 - Languages: en (root), de, fr, it, es, nl, pl, sv, cs, nb, fi, tr. Every home string exists in all 12. Guides exist only for en/de/fr/it/es. Legal pages are EN only (Impressum DE).

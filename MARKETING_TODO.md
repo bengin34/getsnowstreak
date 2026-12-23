@@ -51,3 +51,4 @@
 | 2026-12-20 | Guides (MEN-4438): ski boot fit, ski size chart x 5 langs | ecc:seo, ecc:article-writing, ecc:brand-voice | `--check` 0 warnings, build + selftest pass; no volume data, no native review |
 | 2026-12-22 | `/terms/` page moved here from qrodesk.com, Android lines in support (MEN-4482) | ecc:seo | build 356 pages, selftest ok |
 | 2026-12-23 | Home redesign x12 langs: CC BY piste film hero, 18-gate dated course, cost-per-day bars; full-screen ski/board intro removed; 6 guides + collapsed list | design-taste-frontend | 356 pages, selftest ok, 12 langs x 3 widths no overflow; new strings not native-reviewed |
+| 2026-12-23 | Google Play + App Store in header and sticky bar, browser-language redirect on `/`, social icons in footer | none | 356 pages, selftest ok, redirect cases tested |
