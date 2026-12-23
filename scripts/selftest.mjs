@@ -1,26 +1,30 @@
 // node scripts/selftest.mjs
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { daysUntil, defaultFirstDay, passMath, slalomPath, stuntFrames } from '../assets/js/site.js';
+import { daysUntil, defaultFirstDay, passMath, sessionDates, slalomX } from '../assets/js/site.js';
 
 assert.equal(daysUntil(new Date(2026, 11, 13), new Date(2026, 10, 2)), 41);
 assert.equal(daysUntil(new Date(2027, 2, 29), new Date(2027, 2, 27)), 2); // across DST change
 assert.deepEqual(defaultFirstDay(new Date(2026, 10, 2)), new Date(2026, 11, 13));
-assert.deepEqual(defaultFirstDay(new Date(2026, 11, 10)), new Date(2027, 11, 13));
+assert.deepEqual(defaultFirstDay(new Date(2026, 11, 10)), new Date(2027, 0, 21)); // in season: six weeks out
+assert.deepEqual(defaultFirstDay(new Date(2027, 2, 31)), new Date(2027, 4, 12));
+assert.deepEqual(defaultFirstDay(new Date(2027, 3, 1)), new Date(2027, 11, 13));
 assert.deepEqual(passMath(690, 65, 14), { even: 11, cost: 690 / 14, diff: 220, more: 0 });
 assert.deepEqual(passMath(650, 65, 10), { even: 10, cost: 65, diff: 0, more: 0 });
 assert.equal(passMath(690, 65, 5).more, 6);
 assert.equal(passMath(0, 65, 5), null);
 assert.equal(passMath(690, NaN, 5), null);
-assert.equal(slalomPath(2), 'M50,0 C82,125 82,375 50,500 C18,625 18,875 50,1000');
 {
-  const r = stuntFrames([{ from: [0, 0], to: [100, 0], ms: 100 }, { from: [100, 0], to: [300, 0], ms: 300, h: 50, flip: -360 }], 4);
-  assert.equal(r.duration, 400);
-  assert.equal(r.frames.length, 9); // 5 + 4, shared joint frame not repeated
-  assert.equal(r.frames.at(-1).offset, 1);
-  assert.match(r.frames[6].transform, /translate\(200\.0px, -80\.0px\) rotate\(-180\.0deg\)/); // apex: 4*50*.25 + 30 above
-  assert.deepEqual(r.landings, [{ t: 400, x: 300, y: 0 }]);
+  const today = new Date(2026, 11, 1);
+  const far = sessionDates(new Date(2027, 0, 22), today); // 52 days: starts 42 days before
+  assert.equal(far.length, 18);
+  assert.deepEqual([far[0], far[1], far[3], far[17]], [new Date(2026, 11, 11), new Date(2026, 11, 13), new Date(2026, 11, 18), new Date(2027, 0, 19)]);
+  const late = sessionDates(new Date(2026, 11, 11), today); // 10 days: starts today, 5 sessions fit
+  assert.deepEqual(late[0], today);
+  assert.equal(late.filter(Boolean).length, 5);
+  assert.equal(sessionDates(today, today).filter(Boolean).length, 0);
 }
+assert.ok(slalomX(0.5) < 40 && slalomX(1.5) > 60 && Math.abs(slalomX(18) - 50) < 1e-9); // gates alternate, finish centred
 // MEN-1527: every App Store link and Smart App Banner on the built pages carries the site campaign
 // (go/ = social smart links with their own campaign, generated and tested in agent-ops bin/go-pages)
 {
@@ -52,9 +56,9 @@ assert.equal(slalomPath(2), 'M50,0 C82,125 82,375 50,500 C18,625 18,875 50,1000'
       'c-ticket': el({ value: page.match(/id="c-ticket" value="(\d+)"/)[1] }),
       'c-days': el({ value: '5' }),
     };
-    for (const id of ['first-day', 'count-days', 'count-msg', 'calc', 'c-even', 'c-line', 'c-bar', 'c-mark']) els[id] = el();
+    for (const id of ['first-day', 'count-days', 'count-msg', 'calc', 'c-even', 'c-line']) els[id] = el();
     const unit = el({ textContent: page.match(/id="count-days">[^<]*<\/b> <span>([^<]*)</)[1] });
-    const doc = { getElementById: (id) => els[id], querySelector: (s) => (s === '.count-num span' ? unit : null) };
+    const doc = { getElementById: (id) => els[id], querySelector: (s) => (s === '.count-num span' ? unit : null), querySelectorAll: () => [] };
     globalThis.document = doc;
     await import(`../assets/js/site.js?${lang}`);
     return {

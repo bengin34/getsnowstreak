@@ -19,6 +19,12 @@ Static marketing site for the SnowStreak iOS app (`APPS/snowstreak`). Plain HTML
 
 `site.json.url` is `https://getsnowstreak.app`. To change domain: edit it, rebuild, push. Every canonical, hreflang, sitemap and CNAME follows.
 
+## Home design
+
+- Idea: 18 sessions = 18 slalom gates, dated from the visitor's first ski day (`sessionDates` in `site.js`). Flat colour fields follow piste colours: blue, red, black. No gradients, shadows, kickers or card grids.
+- Film and photos (`assets/video/`, `assets/img/{run,lift,hut}-*`) are cut from one CC BY 4.0 clip. The footer credit is a licence condition: keep it.
+- Hero headline is one line on desktop, two on phones, sized by `h1_fit` in `build.py`. After changing `hero_h1`, check that language at 390 px.
+
 ## Rules
 
 - Languages: en (root), de, fr, it, es, nl, pl, sv, cs, nb, fi, tr. Every home string exists in all 12. Guides exist only for en/de/fr/it/es. Legal pages are EN only (Impressum DE).
