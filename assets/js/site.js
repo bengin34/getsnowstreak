@@ -182,10 +182,9 @@ if (typeof document !== 'undefined') {
     }
   }
 
-  // Android visitors get the Play link in the header and sticky bar
-  const play = document.querySelector('.store[href^="https://play.google.com/"]');
-  if (play && /android/i.test(navigator.userAgent)) {
-    for (const a of document.querySelectorAll('.top-cta, .sticky-cta a')) { a.href = play.href; a.textContent = play.textContent; }
+  // A language picked by hand beats the browser language on the next visit (redirect in build.py)
+  for (const a of document.querySelectorAll('.langs a, .foot-langs a')) {
+    a.addEventListener('click', () => { try { localStorage.setItem('snowstreak-lang', a.lang); } catch {} });
   }
 
   // Close the language menu on outside click

@@ -2,6 +2,7 @@
 <html lang="{{lang}}">
 <head>
 <meta charset="utf-8" />
+{{lang_redirect}}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <title>{{title}}</title>
 <meta name="description" content="{{description}}" />
@@ -41,7 +42,7 @@
       <summary title="{{lang_label}}">{{lang_code}}</summary>
       <ul>{{lang_menu}}</ul>
     </details>
-    <a class="top-cta" href="{{ios_url}}" rel="noopener">{{cta_ios_short}}</a>
+    <div class="top-stores">{{store_links}}</div>
   </div>
 </header>
 
@@ -200,7 +201,7 @@
   <p class="wordmark" aria-hidden="true">SnowStreak</p>
 </footer>
 
-<div class="sticky-cta" id="sticky"><a href="{{ios_url}}" rel="noopener">{{cta_ios_short}}</a></div>
+<div class="sticky-cta" id="sticky">{{store_links}}</div>
 
 <script type="application/json" id="i18n">{{js_json}}</script>
 <script type="module" src="/assets/js/site.js"></script>
