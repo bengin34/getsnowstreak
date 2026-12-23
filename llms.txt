@@ -1,0 +1,31 @@
+# SnowStreak
+
+> SnowStreak is an iPhone and Android app that gets skiers and snowboarders fit before the season with six weeks of short bodyweight sessions, then logs their ski days and shows what the season pass costs per day skied.
+
+- For: recreational skiers and snowboarders, including beginners, who train at home without equipment
+- Training: six-week plan, about 20 minutes a session, bodyweight only
+- Ski-day log: one tap per day, season total, pass cost per day
+- Works offline. No account. No GPS tracking: it does not record runs, speed or routes
+- Free: week 1 of the plan and 5 ski days. Premium: yearly or lifetime. No free trial
+- Languages of this site: English, German, French, Italian, Spanish, Dutch, Polish, Swedish, Czech, Norwegian, Finnish, Turkish
+
+## Get the app
+
+- [App Store](https://apps.apple.com/app/id6821138329?ct=web-site)
+- [Google Play](https://play.google.com/store/apps/details?id=com.dilaradev.snowstreak)
+
+## Guides
+
+- [Ski fitness plan](https://getsnowstreak.app/guides/ski-fitness-plan/)
+- [Ski exercises at home](https://getsnowstreak.app/guides/ski-exercises-at-home/)
+- [Ski fitness test](https://getsnowstreak.app/guides/ski-fitness-test/)
+- [Is a season pass worth it?](https://getsnowstreak.app/guides/ski-season-pass-worth-it/)
+- [Ski cost per day](https://getsnowstreak.app/guides/ski-cost-per-day/)
+- [How to log ski days](https://getsnowstreak.app/guides/ski-day-log/)
+- [All guides](https://getsnowstreak.app/guides/)
+
+## About
+
+- [Support](https://getsnowstreak.app/support/)
+- [Privacy](https://getsnowstreak.app/privacy/)
+- [Terms](https://getsnowstreak.app/terms/)
