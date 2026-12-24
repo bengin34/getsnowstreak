@@ -22,6 +22,7 @@
 - [x] Guides round 5 (MEN-1656): hydration, helmet fit, ski lessons, sun protection, cold hands/feet x en/de/fr/it/es, 2026-12-06. Check GSC clicks 2027-02-04.
 - [x] Guides round 6 start (MEN-1745): avalanche danger scale, goggle lens guide x en/de/fr/it/es, 2026-12-13. 9 topics open in `content/PLAN.md`. Check GSC clicks 2027-02-11.
 - [x] Guides round 6 (MEN-4438): ski boot fit, ski size chart x en/de/fr/it/es, 2026-12-20. 7 topics open. Check GSC clicks 2027-02-18.
+- [x] Guides round 6 (MEN-4527): chairlift/drag lift, ski waxing, binding DIN, off-piste beginners, ski touring fitness x en/de/fr/it/es, 2026-12-24. 2 topics open. Check GSC clicks 2027-02-22.
 - [x] cs, nb, fi home pages with localized screens (MEN-1497, 2026-11-29). No guides in these three yet.
 - [x] tr home page (2026-12-03). No tr screen captures yet: build falls back to en screens. Owner: capture `assets/img/screens/tr/`.
 - [x] App Store campaign link `ct=web-site` on every CTA + Smart App Banner (MEN-1527, 2026-11-30). Source: `mklink snowstreak web site`.
@@ -52,3 +53,4 @@
 | 2026-12-22 | `/terms/` page moved here from qrodesk.com, Android lines in support (MEN-4482) | ecc:seo | build 356 pages, selftest ok |
 | 2026-12-23 | Home redesign x12 langs: CC BY piste film hero, 18-gate dated course, cost-per-day bars; full-screen ski/board intro removed; 6 guides + collapsed list | design-taste-frontend | 356 pages, selftest ok, 12 langs x 3 widths no overflow; new strings not native-reviewed |
 | 2026-12-23 | Google Play + App Store in header and sticky bar, browser-language redirect on `/`, social icons in footer | none | 356 pages, selftest ok, redirect cases tested |
+| 2026-12-24 | Guides (MEN-4527): chairlift, waxing, binding DIN, off-piste, touring fitness x 5 langs; 4 sonnet localization subagents | ecc:seo, ecc:article-writing, ecc:brand-voice (rules applied, skills not loaded) | `--check` 0 warnings, build + selftest pass; no volume data, no native review |
