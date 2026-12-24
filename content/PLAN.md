@@ -21,7 +21,7 @@ Writer rules: `content/README.md`. Every guide links to the hub and at least 2 o
 
 ## App facts (the only app claims allowed)
 
-- SnowStreak, iPhone (iOS). Android: coming to Google Play, not live. Free to start, no account, works offline, data stays on the phone, no GPS tracking.
+- SnowStreak, iPhone (iOS) and Android (Google Play, live; `site.json` `play_live`). Free to start, no account, works offline, data stays on the phone, no GPS tracking.
 - Pre-season: 6 weeks, 3 sessions a week, rotating A/B/C, 17-22 minutes each, bodyweight only, need floor space and a wall.
 - Every session: 2-minute warm-up (march in place 60 s, leg swings 60 s), then 5 exercises as intervals.
   - A Leg strength: squat, reverse lunge, wall sit, glute bridge, calf raise.
@@ -120,6 +120,7 @@ Backlog was empty; topics picked for informational intent with no existing guide
 |---|---|---|---|---|---|
 | round-6: avalanche-danger-scale, ski-goggle-lens-guide | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 |
 | round-6: ski-boot-fit, ski-size-chart | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 |
-| round-6: other 7 | open | open | open | open | open |
+| round-6: how-to-ride-a-chairlift, how-often-to-wax-skis, ski-binding-din-setting, off-piste-skiing-beginners, ski-touring-fitness | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 |
+| round-6: rent-or-buy-skis, skiing-with-glasses | open | open | open | open | open |
 
 avalanche.org returns 403 to scripted fetches; use avalanches.org + slf.ch.
