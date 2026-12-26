@@ -27,3 +27,10 @@
 - GSC: access OK, 0 rows for 2026-11-19..2026-12-16 (worker copy `dispatcher/state/gsc/getsnowstreak.app.json`). No page-2 or low-CTR work possible.
 - Fixed: nothing.
 - Left: (1) confirm sitemap submitted in Search Console (not checked, no gcloud on worker); (2) Bing Webmaster (owner); (3) open guide topics in `content/PLAN.md`; (4) guides only en/de/fr/it/es.
+
+## 2026-12-26 (MEN-4559)
+- Crawl: 381 URLs. FATAL 0 · REVENUE 1 · FLUFF 0
+- GSC: 3 clicks · 18 impr
+- Fixed: nothing
+- Left: 1) `/impressum/` 85-word legal notice; leave concise 2) confirm sitemap submitted in Search Console 3) Bing Webmaster setup
+- GSC window: 2026-11-26..2026-12-23; 2 query/page rows, each 1 impression; no page-2 candidate.
