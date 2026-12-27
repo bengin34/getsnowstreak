@@ -123,4 +123,20 @@ Backlog was empty; topics picked for informational intent with no existing guide
 | round-6: how-to-ride-a-chairlift, how-often-to-wax-skis, ski-binding-din-setting, off-piste-skiing-beginners, ski-touring-fitness | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 |
 | round-6: rent-or-buy-skis, skiing-with-glasses | open | open | open | open | open |
 
+## Round 7 research — MEN-4573 (2026-12-27)
+
+| id | Distinct intent | EN / DE / FR / IT / ES seed phrasing |
+|---|---|---|
+| `ski-pole-length` | Choose alpine pole length; separate from ski length | ski pole length / Skistock Länge / taille bâtons de ski / lunghezza bastoncini sci / longitud bastones esquí |
+| `how-to-carry-skis` | Carry skis through resort safely; separate from packing and ski lessons | how to carry skis / Ski tragen / porter ses skis / trasportare gli sci a mano / cómo llevar los esquís |
+| `ski-goggles-fogging` | Stop condensation while skiing; separate from lens selection and glasses fit | ski goggles fogging / Skibrille beschlägt / masque de ski buée / maschera da sci appannata / gafas de esquí se empañan |
+
+Source leads opened 2026-12-27; verify three topic-specific sources per new guide before publication:
+
+- Rent or buy: [REI first trip](https://www.rei.com/learn/expert-advice/planning-your-first-time-skiing-or-snowboarding.html), [Backcountry rental comparison](https://rentals.backcountry.com/blog/rent-daily-vs-season-rentals-vs-buying.html), [REI ski buying](https://www.rei.com/learn/expert-advice/downhill-skis.html).
+- Glasses: [REI goggles](https://www.rei.com/learn/expert-advice/goggles.html), [Salomon OTG](https://www.salomon.com/en-gb/product/sentry-pro-otg-sigma-li6632), [REI fog](https://www.rei.com/learn/expert-advice/how-to-keep-goggles-from-fogging-up.html).
+- Pole length: [REI pole sizing](https://www.rei.com/learn/expert-advice/ski-poles.html), [Rossignol alpine poles](https://www.rossignol.com/us-en/unisex-all-mountain-poles-tactic-RDN2060000.html); third source pending.
+- Carrying: [REI first trip tips](https://www.rei.com/learn/expert-advice/tips-for-skiing-or-snowboarding.html), [REI how to ski](https://www.rei.com/learn/expert-advice/how-to-ski.html); third source pending.
+- Fogging: [REI fog prevention](https://www.rei.com/learn/expert-advice/how-to-keep-goggles-from-fogging-up.html), [REI goggles](https://www.rei.com/learn/expert-advice/goggles.html), [Salomon goggles](https://www.salomon.com/en-us/sg/a/how-to-choose-your-ski-goggles).
+
 avalanche.org returns 403 to scripted fetches; use avalanches.org + slf.ch.
