@@ -1,0 +1,207 @@
+{
+  "updated": "2026-12-27",
+  "slugs": {
+    "en": "rent-or-buy-skis",
+    "de": "ski-mieten-oder-kaufen",
+    "fr": "louer-ou-acheter-ses-skis",
+    "it": "noleggiare-o-comprare-sci",
+    "es": "alquilar-o-comprar-esquis"
+  },
+  "langs": {
+    "en": {
+      "title": "Rent or Buy Skis? A Practical Decision Guide",
+      "description": "Rent or buy skis: compare ski days, storage, travel, fit and maintenance before deciding which option suits your next season.",
+      "headline": "Should you rent or buy skis?",
+      "lede": "Rent if you are learning, ski infrequently or want to try different equipment. Buying becomes easier to justify when you ski regularly, know what you like and can store and maintain your gear.",
+      "body_html": "<h2>Start with your actual ski days</h2><p>Count days you are likely to ski this season, not an ideal season. A first trip or one short holiday rarely gives you enough time to learn what ski shape and length suit you. Rental shops can match equipment to your current ability and let you change it after a day on snow. REI recommends renting for a first ski trip, including boots and skis, while you learn the basics<sup>[1]</sup>. If you already ski every weekend, repeated rental visits take time; ownership may make more sense. Write down last season’s actual dates before deciding.</p>\n<h2>Compare the full costs</h2><p>Compare a realistic rental quote for your dates with the full cost of ownership. Include skis, bindings, poles, a suitable bag, transport, storage, waxing and edge work. Do not compare only a shop’s daily rental rate with a sale sticker. Some rental businesses offer season rentals, which can suit frequent skiers who do not want to own equipment<sup>[2]</sup>. Check whether a rental includes damage coverage, whether a season rental can be exchanged, and whether a purchase includes binding setup. Terms vary by shop. Use your own expected ski days to divide total cost by days; our <a href=\"guide:ski-cost-per-day\">cost per ski day guide</a> explains the same arithmetic for a season.</p>\n<h2>Fit matters more than a bargain</h2><p>A good deal on the wrong length or type is still the wrong ski. Ski length depends on height, weight, ability, terrain and skiing style; REI’s buying guide treats those as separate choices<sup>[3]</sup>. If you are new, rent a suitable all-round model, take lessons and note what feels easy or difficult. Later, test a shorter and longer version of a model before buying. The <a href=\"guide:ski-size-chart\">ski size chart</a> gives a starting range, but a shop should set up the exact model for you. Boots deserve special attention: feet and lower legs are in them all day. A well-fitted boot can be worth prioritising while you continue to rent skis; see our <a href=\"guide:ski-boot-fit\">boot fit guide</a>.</p>\n<h2>Think through travel and storage</h2><p>Owning skis means carrying them from home to mountain, storing them dry, and travelling with a long bag. If you fly, check your airline’s current sports-baggage rules and any transfer logistics before deciding. If you usually travel by train or change destinations, hiring near the mountain can be simpler. If you live close to a resort and drive there often, ownership becomes more convenient. A season rental may offer a middle route: familiar equipment without choosing a permanent pair. Ask where repairs happen and whether the shop swaps damaged skis during the season<sup>[2]</sup>.</p>\n<h2>When buying makes sense</h2><p>Buy when you can describe the terrain you ski most, the turns you enjoy, and how the models you have tried differ. Choose a ski for your normal day rather than the deepest powder or fastest run you imagine. Ask a qualified shop to mount and adjust the bindings; settings depend on skier details and equipment. Do not copy someone else’s setting. Check the edges and bases before each trip and arrange service when needed. If uncertain, rent the candidate model first. Record days and conditions so you can compare real use, not a single exciting run. Our <a href=\"guide:ski-season-budget\">ski season budget</a> guide helps put equipment alongside travel and lift tickets.</p>\n<h2>A simple decision checklist</h2><p>Rent for a first trip, a single annual holiday, fast-changing skill level, or when storage and travel are difficult. Consider a season rental when you ski often but still want flexibility. Consider buying after several days on different skis, once fit and preferred terrain are clearer. Ask three local shops for comparable quotes and terms. Write down the total for your expected season, then revisit the choice next winter. There is no universal break-even day: equipment choice, location, service and rental terms change the result<sup>[2]</sup>. For your first trip, a <a href=\"guide:ski-fitness-plan\">ski fitness plan</a> can prepare your legs regardless of what you put on your feet.</p>\n<p><a href=\"app\">SnowStreak</a> logs your ski days and helps you see cost per day; it cannot tell you which ski to buy. Free to start on iPhone and Android.</p>",
+      "faq": [
+        {
+          "q": "Should beginners buy skis?",
+          "a": "Usually renting first gives beginners a chance to learn and try different lengths and shapes before choosing a pair."
+        },
+        {
+          "q": "Is a season rental better than daily rental?",
+          "a": "It may be if you ski often. Compare the total, exchange policy, damage terms and service included by local shops."
+        },
+        {
+          "q": "Should I buy boots before skis?",
+          "a": "A properly fitted boot is worth considering first if you ski regularly, even while you keep renting skis."
+        },
+        {
+          "q": "How many days before buying pays off?",
+          "a": "There is no fixed number. Divide your full ownership cost by realistic days and compare it with local rental totals."
+        }
+      ],
+      "sources": [
+        {
+          "label": "REI Co-op. Planning Your First Time Skiing or Snowboarding.",
+          "url": "https://www.rei.com/learn/expert-advice/planning-your-first-time-skiing-or-snowboarding.html"
+        },
+        {
+          "label": "Backcountry Rentals. Rent Daily vs Season Rentals vs Buying.",
+          "url": "https://rentals.backcountry.com/blog/rent-daily-vs-season-rentals-vs-buying.html"
+        },
+        {
+          "label": "REI Co-op. How to Choose Downhill Skis.",
+          "url": "https://www.rei.com/learn/expert-advice/downhill-skis.html"
+        }
+      ]
+    },
+    "de": {
+      "title": "Ski mieten oder kaufen? Entscheidungshilfe",
+      "description": "Ski mieten oder kaufen: Vergleiche Skitage, Passform, Transport und Pflege, bevor du dich für eigene Ski entscheidest.",
+      "headline": "Ski mieten oder kaufen: Was lohnt sich für dich?",
+      "lede": "Miete Ski, wenn du noch lernst, selten fährst oder Modelle ausprobieren willst. Eigene Ski passen eher, wenn du regelmäßig fährst und weißt, was du brauchst.",
+      "body_html": "<h2>Zähle echte Skitage</h2><p>Plane mit den Tagen, die du tatsächlich fahren wirst. Eine Woche Urlaub ist etwas anderes als jedes Wochenende am Berg. Für den ersten Skikurs empfiehlt REI Leihausrüstung, damit du Technik und Vorlieben kennenlernst<sup>[1]</sup>. In Österreich oder Südtirol kannst du oft direkt am Skiort leihen und bei Bedarf die Länge wechseln. Notiere die Skitage der letzten Saison statt nur die Wunschzahl für die nächste.</p>\n<h2>Rechne vollständig</h2><p>Vergleiche das Angebot für deine Reisedaten mit Anschaffung, Bindung, Tasche, Transport, Lagerung und Service. Eine Saisonmiete kann für häufige Skitage eine Alternative zum täglichen Ausleihen sein<sup>[2]</sup>. Frage nach Versicherung, Tauschmöglichkeiten und Kantenschliff; die Bedingungen sind je nach Verleih verschieden. Der <a href=\"guide:ski-cost-per-day\">Preis pro Skitag</a> hilft, Gesamtkosten auf reale Tage umzulegen. Ein vermeintlich günstiger Kauf wird teuer, wenn du das Material kaum nutzt.</p>\n<h2>Erst Passform, dann Kauf</h2><p>Länge, Gewicht, Können und Gelände beeinflussen die Skiwahl<sup>[3]</sup>. Teste Modelle auf deiner üblichen Piste und frage nach einer anderen Länge, wenn das Drehen schwerfällt. Unsere <a href=\"guide:ski-size-chart\">Skilängen-Tabelle</a> liefert nur einen Startwert. Besonders wichtig sind passende Schuhe; im <a href=\"guide:ski-boot-fit\">Skischuh-Ratgeber</a> findest du die Grundlagen. Gut passende eigene Schuhe und geliehene Ski können eine sinnvolle Kombination sein.</p>\n<h2>Transport und Pflege</h2><p>Eigene Ski brauchen einen trockenen Lagerplatz und regelmäßige Kontrolle von Belag und Kanten. Bei Bahnreisen oder Flügen kommen Gepäckregeln und Transfers dazu. Prüfe die aktuellen Bedingungen deiner Verbindung. Wer in Bergnähe wohnt und oft mit dem Auto fährt, hat weniger Aufwand. Frage beim Saisonverleih, ob Reparaturen und ein Tausch bei Schäden möglich sind<sup>[2]</sup>.</p>\n<h2>Wann eigene Ski passen</h2><p>Kaufe erst, wenn du Gelände und Fahrstil beschreiben und zwei getestete Modelle vergleichen kannst. Lass Bindungen im Fachgeschäft montieren und einstellen; übernimm keine fremden Werte. Wähle für den normalen Skitag, nicht für eine seltene Extremsituation. Im <a href=\"guide:ski-season-budget\">Skisaison-Budget</a> gehören Ausrüstung, Anreise und Liftkarte zusammen. Teste das Wunschmodell möglichst vor dem Kauf.</p>\n<h2>Entscheidung in drei Schritten</h2><p>Erstens: reale Skitage zählen. Zweitens: drei Angebote mit gleichen Leistungen vergleichen. Drittens: Fahrgefühl, Platz zu Hause und Reiseweg berücksichtigen. Anfänger und gelegentliche Urlauber fahren oft mit Miete gut; bei häufigen Tagen kann Kauf sinnvoll werden. Einen allgemeingültigen Tag für die Gewinnschwelle gibt es nicht<sup>[2]</sup>. Unabhängig von der Ausrüstung bereitet dich ein <a href=\"guide:ski-fitness-plan\">Skigymnastik-Plan</a> auf die Saison vor.</p>\n<p><a href=\"app\">SnowStreak</a> protokolliert Skitage und zeigt Kosten pro Tag. Die App wählt keine Ski für dich. Kostenloser Einstieg auf iPhone und Android.</p>",
+      "faq": [
+        {
+          "q": "Sollten Anfänger Ski kaufen?",
+          "a": "Meist lohnt es sich, zunächst verschiedene Leihski zu testen und das eigene Können einzuschätzen."
+        },
+        {
+          "q": "Lohnt eine Saisonmiete?",
+          "a": "Vergleiche Gesamtpreis, Tausch, Versicherung und Service mit Tagesmiete und Kauf."
+        },
+        {
+          "q": "Skischuhe kaufen, Ski leihen?",
+          "a": "Das kann für regelmäßige Fahrer sinnvoll sein, wenn die eigenen Schuhe fachgerecht passen."
+        },
+        {
+          "q": "Ab wie vielen Skitagen lohnt der Kauf?",
+          "a": "Es gibt keine feste Zahl. Rechne Gesamtkosten mit deinen realistischen Skitagen und lokalen Mietangeboten."
+        }
+      ],
+      "sources": [
+        {
+          "label": "REI Co-op. Planning Your First Time Skiing or Snowboarding.",
+          "url": "https://www.rei.com/learn/expert-advice/planning-your-first-time-skiing-or-snowboarding.html"
+        },
+        {
+          "label": "Backcountry Rentals. Rent Daily vs Season Rentals vs Buying.",
+          "url": "https://rentals.backcountry.com/blog/rent-daily-vs-season-rentals-vs-buying.html"
+        },
+        {
+          "label": "REI Co-op. How to Choose Downhill Skis.",
+          "url": "https://www.rei.com/learn/expert-advice/downhill-skis.html"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Louer ou acheter ses skis : comment choisir",
+      "description": "Louer ou acheter ses skis : comparez vos journées, le réglage, le transport et l’entretien avant de vous décider.",
+      "headline": "Faut-il louer ou acheter ses skis ?",
+      "lede": "Louez si vous débutez, skiez peu ou souhaitez essayer plusieurs modèles. Acheter devient plus pertinent quand vous skiez souvent et connaissez vos préférences.",
+      "body_html": "<h2>Comptez les journées réelles</h2><p>Une semaine de vacances aux Arcs ne représente pas la même utilisation que tous les week-ends en station. Notez les journées effectuées l’hiver dernier et estimez celles de cette saison avec prudence. REI conseille la location lors d’un premier séjour pour apprendre et découvrir le matériel<sup>[1]</sup>. Un magasin en station peut souvent vous proposer une autre taille après un essai; vérifiez ses conditions avant de réserver.</p>\n<h2>Comparez le coût complet</h2><p>Ajoutez au prix d’achat les fixations, le sac, le transport, le rangement et l’entretien. Comparez ce total au devis de location correspondant à vos dates. La location à la saison peut convenir aux skieurs réguliers qui veulent garder de la souplesse<sup>[2]</sup>. Demandez ce qui est compris: dommages, échange, affûtage et réglage. Notre guide du <a href=\"guide:ski-cost-per-day\">coût par journée de ski</a> explique comment répartir une dépense sur les jours réellement skiés.</p>\n<h2>Essayez avant de choisir</h2><p>Taille, poids, niveau et terrain influencent le choix des skis<sup>[3]</sup>. Ne choisissez pas un modèle sur sa seule promotion. Testez-le sur vos pistes habituelles et comparez deux longueurs. Le <a href=\"guide:ski-size-chart\">guide des tailles de skis</a> donne une base, pas un réglage définitif. Les chaussures méritent une attention particulière: consultez notre <a href=\"guide:ski-boot-fit\">guide d’ajustement des chaussures</a>. Acheter des chaussures adaptées tout en louant les skis peut être logique si vous skiez régulièrement.</p>\n<h2>Transport et entretien</h2><p>Posséder des skis implique un espace sec, un contrôle des carres et de la semelle, et un sac adapté. Si vous venez en train ou en avion, vérifiez les règles actuelles de bagages sportifs et le transfert jusqu’à la station. La location sur place simplifie souvent ce trajet. Si vous vivez près d’une station et venez en voiture, vos propres skis peuvent être plus pratiques. Une location saisonnière offre parfois réparations ou échange<sup>[2]</sup>.</p>\n<h2>Le bon moment pour acheter</h2><p>Achetez quand vous savez décrire les pistes que vous fréquentez et ce que vous avez aimé ou non sur plusieurs skis. Choisissez pour vos journées ordinaires. Confiez le montage et le réglage des fixations à un professionnel. Notre <a href=\"guide:ski-season-budget\">budget de saison</a> remet l’équipement dans l’ensemble des dépenses. Si le doute persiste, louez le modèle envisagé une journée.</p>\n<h2>Décidez en trois questions</h2><p>Combien de journées réalistes? Quel coût total selon les devis locaux? Où rangerez-vous et transporterez-vous les skis? Pour une première saison ou un court séjour annuel, la location laisse plus de liberté. Pour de nombreuses sorties, l’achat mérite un calcul. Il n’existe pas de seuil universel<sup>[2]</sup>. Quel que soit votre choix, un <a href=\"guide:ski-fitness-plan\">programme de préparation au ski</a> aide à préparer la saison.</p>\n<p><a href=\"app\">SnowStreak</a> enregistre vos journées et calcule le coût par jour. L’application ne choisit pas vos skis. Démarrage gratuit sur iPhone et Android.</p>",
+      "faq": [
+        {
+          "q": "Faut-il acheter des skis pour débuter ?",
+          "a": "Louer d’abord permet d’essayer plusieurs modèles pendant que votre technique évolue."
+        },
+        {
+          "q": "La location à la saison vaut-elle le coup ?",
+          "a": "Comparez le coût, les échanges, les dommages et le service compris avec une location à la journée."
+        },
+        {
+          "q": "Peut-on acheter les chaussures et louer les skis ?",
+          "a": "Oui, si les chaussures sont bien ajustées; cela laisse le choix des skis ouvert."
+        },
+        {
+          "q": "À partir de combien de jours acheter ?",
+          "a": "Aucun seuil ne convient à tous. Calculez avec vos vrais jours et les devis de votre station."
+        }
+      ],
+      "sources": [
+        {
+          "label": "REI Co-op. Planning Your First Time Skiing or Snowboarding.",
+          "url": "https://www.rei.com/learn/expert-advice/planning-your-first-time-skiing-or-snowboarding.html"
+        },
+        {
+          "label": "Backcountry Rentals. Rent Daily vs Season Rentals vs Buying.",
+          "url": "https://rentals.backcountry.com/blog/rent-daily-vs-season-rentals-vs-buying.html"
+        },
+        {
+          "label": "REI Co-op. How to Choose Downhill Skis.",
+          "url": "https://www.rei.com/learn/expert-advice/downhill-skis.html"
+        }
+      ]
+    },
+    "it": {
+      "title": "Noleggiare o comprare gli sci: come decidere",
+      "description": "Noleggiare o comprare gli sci: valuta giornate, vestibilità, trasporto e manutenzione prima di scegliere.",
+      "headline": "Conviene noleggiare o comprare gli sci?",
+      "lede": "Noleggia se stai imparando, scii pochi giorni o vuoi provare modelli diversi. Comprare ha più senso quando vai spesso sulla neve e conosci le tue preferenze.",
+      "body_html": "<h2>Parti dalle giornate effettive</h2><p>Una settimana in Trentino non equivale a sciare ogni fine settimana. Conta le uscite dell’inverno passato e fai una stima prudente della prossima stagione. Per il primo viaggio REI suggerisce di noleggiare l’attrezzatura mentre impari<sup>[1]</sup>. Chiedi al negozio in località se puoi cambiare lunghezza dopo una prova: condizioni e disponibilità variano.</p>\n<h2>Fai il conto completo</h2><p>Al prezzo d’acquisto aggiungi attacchi, sacca, trasporto, deposito e manutenzione di soletta e lamine. Confronta questa cifra con un preventivo di noleggio per le tue date. Il noleggio stagionale può essere una soluzione intermedia per chi scia spesso<sup>[2]</sup>. Chiedi se comprende danni, sostituzioni e regolazioni. Il nostro articolo sul <a href=\"guide:ski-cost-per-day\">costo per giornata sugli sci</a> mostra come dividere la spesa per le uscite reali.</p>\n<h2>Prova la misura giusta</h2><p>Altezza, peso, livello e terreno contano nella scelta dello sci<sup>[3]</sup>. Una promozione non compensa un modello inadatto. Prova due lunghezze sulla pista che frequenti di solito. La <a href=\"guide:ski-size-chart\">tabella delle lunghezze</a> è un punto di partenza. Gli scarponi richiedono attenzione ancora maggiore: consulta la <a href=\"guide:ski-boot-fit\">guida alla calzata</a>. Scarponi propri ben adattati e sci a noleggio sono una combinazione possibile.</p>\n<h2>Trasporto e manutenzione</h2><p>Gli sci propri richiedono un posto asciutto, controlli delle lamine e una sacca. In treno o in aereo verifica le regole aggiornate per l’attrezzatura sportiva e il trasferimento verso la stazione. Noleggiare vicino agli impianti può semplificare il viaggio. Se abiti vicino alle piste e vai in auto, avere i propri sci è più comodo. Nel noleggio stagionale chiedi cosa succede se serve una riparazione<sup>[2]</sup>.</p>\n<h2>Quando acquistare</h2><p>Compra quando sai descrivere il terreno abituale e confrontare modelli già provati. Scegli per le giornate normali, non per una rara nevicata perfetta. Fai montare e regolare gli attacchi da un professionista. Inserisci l’attrezzatura nel <a href=\"guide:ski-season-budget\">budget della stagione sciistica</a> insieme a viaggio e skipass. Se sei indeciso, noleggia prima il modello che vorresti comprare.</p>\n<h2>Tre domande finali</h2><p>Quante giornate farai davvero? Quanto costano le alternative complete nella tua località? Hai spazio e un modo semplice per trasportare gli sci? Per un principiante o una vacanza breve il noleggio offre flessibilità. Per molte uscite vale la pena calcolare l’acquisto. Non esiste un numero di giorni valido per tutti<sup>[2]</sup>. Un <a href=\"guide:ski-fitness-plan\">programma di preparazione allo sci</a> resta utile in entrambi i casi.</p>\n<p><a href=\"app\">SnowStreak</a> registra le giornate e calcola il costo per uscita. Non sceglie gli sci al posto tuo. Puoi iniziare gratis su iPhone e Android.</p>",
+      "faq": [
+        {
+          "q": "Chi inizia dovrebbe comprare gli sci?",
+          "a": "Meglio provare prima diversi modelli a noleggio mentre cambia la tecnica."
+        },
+        {
+          "q": "Conviene il noleggio stagionale?",
+          "a": "Dipende da costo totale, possibilità di cambio, danni e servizi inclusi."
+        },
+        {
+          "q": "Posso comprare gli scarponi e noleggiare gli sci?",
+          "a": "Sì, se gli scarponi sono adattati correttamente ai piedi."
+        },
+        {
+          "q": "Dopo quanti giorni conviene comprare?",
+          "a": "Non c’è una soglia fissa: usa le tue giornate realistiche e i preventivi locali."
+        }
+      ],
+      "sources": [
+        {
+          "label": "REI Co-op. Planning Your First Time Skiing or Snowboarding.",
+          "url": "https://www.rei.com/learn/expert-advice/planning-your-first-time-skiing-or-snowboarding.html"
+        },
+        {
+          "label": "Backcountry Rentals. Rent Daily vs Season Rentals vs Buying.",
+          "url": "https://rentals.backcountry.com/blog/rent-daily-vs-season-rentals-vs-buying.html"
+        },
+        {
+          "label": "REI Co-op. How to Choose Downhill Skis.",
+          "url": "https://www.rei.com/learn/expert-advice/downhill-skis.html"
+        }
+      ]
+    },
+    "es": {
+      "title": "Alquilar o comprar esquís: cómo decidir",
+      "description": "Alquilar o comprar esquís: compara días de uso, ajuste, transporte y mantenimiento antes de elegir.",
+      "headline": "¿Conviene alquilar o comprar esquís?",
+      "lede": "Alquila si estás aprendiendo, esquías pocos días o quieres probar varios modelos. Comprar puede compensar si sales a menudo y ya sabes qué esquís te gustan.",
+      "body_html": "<h2>Cuenta los días reales</h2><p>Una semana en Sierra Nevada no equivale a esquiar todos los fines de semana. Mira cuántos días saliste la temporada pasada y calcula la siguiente con prudencia. Para un primer viaje, REI aconseja alquilar el equipo mientras aprendes<sup>[1]</sup>. Pregunta en la tienda de la estación si puedes cambiar la longitud después de probarla; cada alquiler tiene sus condiciones.</p>\n<h2>Calcula el coste completo</h2><p>Al precio de los esquís suma fijaciones, funda, transporte, espacio para guardarlos y mantenimiento de cantos y suelas. Compáralo con un presupuesto de alquiler para tus fechas. El alquiler de temporada puede ser una opción intermedia si vas mucho a la nieve<sup>[2]</sup>. Consulta daños, cambios de modelo y ajustes incluidos. Nuestra guía del <a href=\"guide:ski-cost-per-day\">coste por día de esquí</a> explica cómo repartir los gastos entre las jornadas reales.</p>\n<h2>Prueba el ajuste</h2><p>La altura, el peso, el nivel y el terreno influyen en la elección de esquís<sup>[3]</sup>. Una rebaja no arregla una longitud inadecuada. Prueba dos medidas en tus pistas habituales. La <a href=\"guide:ski-size-chart\">tabla de medidas de esquís</a> es una referencia inicial. También importa mucho la bota: lee la <a href=\"guide:ski-boot-fit\">guía de ajuste de botas</a>. Comprar botas bien ajustadas y seguir alquilando esquís puede tener sentido si esquías con frecuencia.</p>\n<h2>Transporte y cuidado</h2><p>Tus propios esquís necesitan un lugar seco, revisiones de cantos y una funda. Si viajas en tren o avión, consulta las normas actuales de equipaje deportivo y cómo llegarás a la estación. Alquilar allí puede ahorrarte ese traslado. Si vives cerca de pistas y conduces, el equipo propio resulta más cómodo. En un alquiler de temporada pregunta cómo se gestionan reparaciones y cambios<sup>[2]</sup>.</p>\n<h2>Cuándo comprar</h2><p>Compra cuando puedas describir tus pistas habituales y comparar varios modelos que hayas probado. Elige para un día normal, no para una bajada excepcional. Encarga el montaje y ajuste de fijaciones a un profesional. Incluye la compra dentro de tu <a href=\"guide:ski-season-budget\">presupuesto de temporada</a>, junto al viaje y el forfait. Si dudas, alquila antes el modelo que estás considerando.</p>\n<h2>Tres preguntas para decidir</h2><p>¿Cuántos días vas a esquiar realmente? ¿Cuánto cuestan las opciones completas en tu zona? ¿Dónde guardarás y cómo llevarás los esquís? Para principiantes y viajes cortos, alquilar da flexibilidad. Si esquías a menudo, calcula la compra. No existe un día de amortización universal<sup>[2]</sup>. Un <a href=\"guide:ski-fitness-plan\">plan de preparación física para esquiar</a> te ayuda a llegar preparado en ambos casos.</p>\n<p><a href=\"app\">SnowStreak</a> registra tus días y calcula el coste por jornada. No elige esquís por ti. Puedes empezar gratis en iPhone y Android.</p>",
+      "faq": [
+        {
+          "q": "¿Debe comprar esquís una persona principiante?",
+          "a": "Alquilar primero permite probar modelos mientras mejora la técnica."
+        },
+        {
+          "q": "¿Compensa alquilar toda la temporada?",
+          "a": "Compara coste total, cambios, cobertura de daños y servicios con las otras opciones."
+        },
+        {
+          "q": "¿Puedo comprar botas y alquilar esquís?",
+          "a": "Sí, si las botas están bien ajustadas; así conservas flexibilidad para elegir esquís."
+        },
+        {
+          "q": "¿Tras cuántos días compensa comprar?",
+          "a": "No hay un número fijo. Usa tus días reales y presupuestos de alquiler locales."
+        }
+      ],
+      "sources": [
+        {
+          "label": "REI Co-op. Planning Your First Time Skiing or Snowboarding.",
+          "url": "https://www.rei.com/learn/expert-advice/planning-your-first-time-skiing-or-snowboarding.html"
+        },
+        {
+          "label": "Backcountry Rentals. Rent Daily vs Season Rentals vs Buying.",
+          "url": "https://rentals.backcountry.com/blog/rent-daily-vs-season-rentals-vs-buying.html"
+        },
+        {
+          "label": "REI Co-op. How to Choose Downhill Skis.",
+          "url": "https://www.rei.com/learn/expert-advice/downhill-skis.html"
+        }
+      ]
+    }
+  }
+}
