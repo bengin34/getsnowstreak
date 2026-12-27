@@ -121,7 +121,7 @@ Backlog was empty; topics picked for informational intent with no existing guide
 | round-6: avalanche-danger-scale, ski-goggle-lens-guide | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 | written 2026-12-13 |
 | round-6: ski-boot-fit, ski-size-chart | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 | written 2026-12-20 |
 | round-6: how-to-ride-a-chairlift, how-often-to-wax-skis, ski-binding-din-setting, off-piste-skiing-beginners, ski-touring-fitness | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 | written 2026-12-24 |
-| round-6: rent-or-buy-skis, skiing-with-glasses | open | open | open | open | open |
+| round-6: rent-or-buy-skis, skiing-with-glasses | written 2026-12-28 | written 2026-12-28 | written 2026-12-28 | written 2026-12-28 | written 2026-12-28 |
 
 ## Round 7 research — MEN-4573 (2026-12-27)
 
