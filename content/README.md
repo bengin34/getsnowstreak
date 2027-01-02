@@ -6,6 +6,7 @@ Check one file: `python3 scripts/build.py --check content/<topic-id>.json` (no E
 
 ```json
 {
+  "published": "2026-11-02",
   "updated": "2026-11-02",
   "slugs": { "en": "ski-fitness-plan", "de": "skigymnastik-plan", "fr": "preparation-physique-ski", "it": "preparazione-atletica-sci", "es": "preparacion-fisica-esqui" },
   "langs": {
@@ -25,6 +26,7 @@ Check one file: `python3 scripts/build.py --check content/<topic-id>.json` (no E
 
 Rules (`--check` enforces ERROR, warns WARN):
 
+- `published` = first publish date, never changes; `updated` = last content change.
 - Slugs: lowercase ascii, digits, hyphens; local keyword in the slug.
 - `body_html` tags: h2, h3, p, ul, ol, li, strong, em, a, br, sup, table/thead/tbody/tr/th/td (wrap tables in `<div class="table-scroll">`). No h1, no inline styles, no classes except `table-scroll`.
 - Links to another guide: `href="guide:<topic-id>"` (build resolves to that guide's URL in the same language). Home: `href="/"`. App Store: `href="app"`. No other internal URLs.
