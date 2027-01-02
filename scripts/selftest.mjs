@@ -90,4 +90,16 @@ assert.ok(slalomX(0.5) < 40 && slalomX(1.5) > 60 && Math.abs(slalomX(18) - 50) <
   assert.match(fi.line.innerHTML, /€/);
   delete globalThis.document;
 }
+// MEN-4732: a pushed search query (agent-ops docs/seo/queue.md `refresh` rows) stays in title, H1 and intro of the built guide
+for (const [slug, query] of [
+  ['ski-exercises-at-home', 'exercises for skiing'],
+  ['snowboard-workout', 'snowboard exercises'],
+  ['snowboard-workout', 'snowboard workout'],
+  ['squats-for-skiing', 'ski leg workout'],
+]) {
+  const page = readFileSync(new URL(`../guides/${slug}/index.html`, import.meta.url), 'utf8');
+  for (const [part, re] of [['title', /<title>(.*?)<\/title>/s], ['h1', /<h1[^>]*>(.*?)<\/h1>/s], ['intro', /<h1[^>]*>.*?<\/h1>.*?<p class="lede[^"]*">(.*?)<\/p>/s]]) {
+    assert.ok(page.match(re)?.[1].toLowerCase().includes(query), `${slug}: "${query}" missing from ${part}`);
+  }
+}
 console.log('selftest ok');
