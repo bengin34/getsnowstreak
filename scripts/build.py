@@ -98,6 +98,13 @@ def check_guide(path, topics):
     slugs = g.get("slugs", {})
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(g.get("updated", ""))):
         errors.append("updated must be YYYY-MM-DD")
+    # without "published", datePublished follows "updated", so a later bump would rewrite it
+    published = g.get("published")
+    if published is None:
+        if str(g.get("updated", "")) >= "2027-01-01":
+            errors.append('published (first publish date) required when updated is 2027 or later')
+    elif not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(published)):
+        errors.append("published must be YYYY-MM-DD")
     for lang in LANGS:
         where = f"{lang}:"
         if lang not in g.get("langs", {}) and lang != "en":
