@@ -34,3 +34,11 @@
 - Fixed: nothing
 - Left: 1) `/impressum/` 85-word legal notice; leave concise 2) confirm sitemap submitted in Search Console 3) Bing Webmaster setup
 - GSC window: 2026-11-26..2026-12-23; 2 query/page rows, each 1 impression; no page-2 candidate.
+
+## 2027-01-02 (MEN-4732)
+- Crawl: 391 URLs. FATAL 0 · REVENUE 1 · FLUFF 0
+- GSC: 4 clicks · 16 impr
+- Fixed: nothing
+- Left: 1) `/impressum/` 85-word legal notice 2) indexing cliff: 24 indexed, 335 not indexed; cause unknown 3) sitemap submission unconfirmed; Bing setup pending
+- GSC window: 2026-12-02..2026-12-29; 3 query/page rows, 1 impression each; no eligible page-2 push or low-CTR rewrite.
+- Index state: 5/5 sampled guides crawled, not indexed; GSC Manual actions check pending. No recovery claim.

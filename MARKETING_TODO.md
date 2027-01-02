@@ -13,7 +13,9 @@
 
 ## Next
 - [x] Localized screens: de/fr/it/es home use `assets/img/screens/<lang>/` sim captures (MEN-1170, retry of MEN-1164, 2026-11-26). FR home captured at text size small (app bug MEN-1168).
-- [ ] Search Console + Bing Webmaster after domain; submit sitemap.
+- [x] Search Console property access: `sc-domain:getsnowstreak.app` for agent-ops service account (2026-12-16).
+- [ ] Confirm sitemap submitted in Search Console; submission unverified (2027-01-02).
+- [ ] Bing Webmaster setup pending (2027-01-02).
 - [x] Content: 8 guides x 5 langs (`content/PLAN.md`), hub + cluster, guides index per language, home guides block (2026-11-02).
 - [x] Guides round 2: 30 new en guides (2026-11-04). Translated to de/fr/it/es (MEN-133, 2026-11-12). Open: refresh pass prices each autumn.
 - [x] Guides round 3 (MEN-1040): 8 en trip-planning guides (when/where/where to stay), 2026-11-20. Translated to de/fr/it/es (MEN-1081 + MEN-1047, 2026-11-26).
